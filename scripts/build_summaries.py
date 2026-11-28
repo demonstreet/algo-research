@@ -3,6 +3,7 @@
 """Generate three-length summaries of ad business & algorithm evolution for 21 companies."""
 from __future__ import annotations
 
+import os
 import re
 from datetime import date
 from pathlib import Path
@@ -69,7 +70,7 @@ Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；
 
 ### 算法演进
 
-搜索排序长期围绕 **CTR 预估 + 质量分去位置偏差**（2008年改进）。大规模 **LR** 与特征工程曾是主流，此后逐步引入 **DNN、深度因子化机、Wide&Deep** 于 YouTube 与 Display。**Learning to Rank** 与 **智能出价（Target CPA/ROAS）** 把广告主目标下沉到拍卖层。AdSense 与 AdMob 共用竞价基础设施，实现跨 surface 的实时拍卖。近年 **大型 Transformer** 用于检索广告相关性、**LLM** 辅助创意与受众扩展；YouTube 侧强调观看序列与 engagement 多目标。工程师文化强调 **大规模 A/B 实验** 与 **延迟预算**（百毫秒级竞价），算法迭代与收入规模化一体。
+搜索排序长期围绕 **CTR 预估 + 质量分去位置偏差**（2008年改进）。大规模 **LR** 与特征工程曾是主流，此后逐步引入 **DNN、深度因子化机、Wide&Deep** 于 YouTube 与 Display。**Learning to Rank** 与 **智能出价（Target CPA/ROAS）** 把广告主目标下沉到拍卖层。AdSense 与 AdMob 共用竞价基础设施，实现跨 surface 的实时拍卖。近年 **大型 Transformer** 用于检索广告相关性、**LLM** 辅助创意与受众扩展；YouTube 侧强调观看序列与 engagement 多目标。2025 起 **AI Max for Search** 将无关键词匹配、落地页动态文案与 Final URL 扩展打包为「一键增强」，典型转化 uplift 14–27%；2026 扩展至 Shopping/旅行并在 **Gemini AI Brief** 中嵌入品牌话术与受众指引，DSA 计划 2027 前统一迁移。工程师文化强调 **大规模 A/B 实验** 与 **延迟预算**（百毫秒级竞价），算法迭代与收入规模化一体。
 
 ### 阶段小结
 
@@ -78,9 +79,9 @@ Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；
 | 2000–2005 | 关键词 CPC、PageRank 有机分置 |
 | 2006–2012 | 质量分、AdSense、移动 AdMob |
 | 2013–2018 | 自动化出价、UAC、Shopping |
-| 2019–2026 | Privacy Sandbox、PMax、生成式素材辅助 |
+| 2019–2026 | Privacy Sandbox、PMax、**AI Max**（2025 全球 beta→2026 Shopping/Travel）、AI Brief |
 """,
-"""Google 2000年 **AdWords** 以关键词拍卖商业化搜索，2003年 **AdSense** 扩展至联盟。2006年起 **Ad Rank = 出价×质量分**，质量分绑定预期 CTR 与相关性，广告主不能单靠高价占位。收购 DoubleClick、YouTube 后形成搜索+展示+视频闭环；**智能出价**将 Target CPA/ROAS 下沉至拍卖层。算法从 LR 特征工程演进到 **DNN/Wide&Deep**，YouTube 强调观看序列多目标。Privacy Sandbox 与 Cookie 受限背景下，第一方数据与实验驱动迭代仍是核心。阶段：关键词时代→质量分与移动→自动化投放→隐私时代的建模广告。
+"""Google **AdWords/AdSense** 奠基搜索拍卖与质量分；DoubleClick、YouTube、PMax 扩面。2025–2026 **AI Max** 扩展 query、动态文案与落地页匹配；**AI Brief** 用 Gemini 约束品牌话术。算法 LR→DNN，智能出价 Target CPA/ROAS；Privacy Sandbox 下第一方与实验仍为核心。阶段：关键词→质量分移动→自动化→AI Max 生成式投放。
 """
 ),
 (
@@ -91,13 +92,13 @@ Facebook 2007年在 **News Feed** 试水广告，2009–2012年移动端滞后�
 
 ### 算法演进
 
-早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024–2025 **GEM（Generative Ads Recommendation）** 与 **Meta Lattice** 用更大统一模型跨目标与版位泛化，替代多小模型分治，提升 Reels 等场景转化。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
+早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024 末 **Andromeda** 检索引擎在 Grace Hopper/MTIA 上把检索模型容量提升约 10⁴ 倍，召回质量 +8%；2025 **GEM** 承接排序阶段，Lattice 向前段排序延伸，Instagram/Facebook Feed 转化显著抬升。Andromeda+GEM 构成「召回—排序」双大模型栈，替代碎片化小模型。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
 
 ### 阶段小结
 
 Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排序模型（Lattice/GEM）** 与 **短视频/Reels 库存**；隐私约束使第一方事件与建模 ROI 成为优化核心。
 """,
-"""Meta 广告主线是 **News Feed 原生**：2007起步，2012后移动 Feed 扭转颓势，2013 **FBX 再营销** 进 Feed。定向依赖社交图谱、兴趣、**Lookalike**；拍卖重预估总价值而非纯出价。Instagram/Reels 接力库存；**Audience Network** 外溢。算法上反馈（隐藏、举报）调相关性；2024 **GEM** 与 **Lattice** 用大模型统一多目标多版位排序，替代碎片化小模型。ATT 后强调转化建模与 AEM。阶段：桌面→移动原生→程序化再营销→大模型统一排序与隐私测量。
+"""Meta Feed 原生与移动翻盘；FBX、Reels、Audience Network 扩库存。2024 **Andromeda** 检索扩容十倍以上复杂度；2025 **GEM** 排序统一多目标，Lattice 前段延伸。社交图谱+Lookalike；ATT 后转化建模与 AEM。阶段：桌面→移动→再营销→Andromeda+GEM 双栈与隐私测量。
 """
 ),
 (
@@ -142,7 +143,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-吴雪军等自百度引入网盟式架构；盖坤 **MLR**（2011）提升 CTR；袁泉团队手淘推荐 **face 流** 与双十一推荐全面上线。**DIN 深度兴趣网络**（2017）用行为序列改 CTR；集团 **ALL IN 深度学习** 后 ESMM、多任务 CVR、强化学习调 λ（DQN 预算波动）。蒋龙推动 **数据驱动大规模 ML 系统** 与算法委员会人才培养。近年 **广告大模型 LMA、AIGB 出价、万相创意**，以及合约与 RTB 混合拍卖（市场经济式全局最优）。优化目标从点击扩展到 **成交、ROI、加购、长期 LTV**。
+吴雪军等自百度引入网盟式架构；盖坤 **MLR**（2011）提升 CTR；袁泉团队手淘推荐 **face 流** 与双十一推荐全面上线。**DIN 深度兴趣网络**（2017）用行为序列改 CTR；集团 **ALL IN 深度学习** 后 ESMM、多任务 CVR、强化学习调 λ（DQN 预算波动）。蒋龙推动 **数据驱动大规模 ML 系统** 与算法委员会人才培养。2024–2025 **LMA2** 落地：**URM** 通用召回大模型以 Prompt 多任务召回、异步推理上线展示广告；**MIM** 多模态兴趣建模（Pre-train→Post-train→CTR）多期大促 CTR +5%。另推 **AIGB 出价、万相点睛/创意** 与合约—RTB 混合拍卖。优化目标从点击扩展到 **成交、ROI、加购、长期 LTV**。
 
 ### 阶段小结
 
@@ -159,7 +160,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-广点通从广告主手工规则走向 **机器智能出价**（对比百度谷歌）。朋友圈 **多目标 NN+回归** 估质量因子； **oCPA/oCPM** 与智能投放 3.0。2024 公开 **多嵌入范式** 缓解维度坍塌、**AME/STEM** 解兴趣纠缠，朋友圈 pCTR/pCVR GMV 显著提升；**GraphSage** 社交嵌入入 CTR。**长行为序列**：分层硬搜索、DARE、DSI-TIN、目标解耦 SASRec，视频号 GMV +4.22%。 **混元大模型**：妙思创意、小店智投、小游戏智投；生成式召回探索。微信独立投放与数据防火墙曾限制跨端标签，AMS 持续打通。
+广点通从广告主手工规则走向 **机器智能出价**（对比百度谷歌）。朋友圈 **多目标 NN+回归** 估质量因子； **oCPA/oCPM** 与智能投放 3.0。2024 **广告投放 3.0** 以「新广告 ID+资产库」将同质计划从约 770 万收敛至 70 万，稳定性 +26%；同年四季度 **LFM4Ads** 广告基础大模型迁移 U/R/C 表征，平台 GMV +2.45%。SIGKDD 公开 **多嵌入、AME/STEM**；**长序列 TIN** 拉升视频号 GMV。**混元** 赋能妙思、小店智投与生成式召回。微信跨端标签与体验克制仍是长期命题。
 
 ### 阶段小结
 
@@ -176,7 +177,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。近年 **文心大模型** 融入创意、语义理解与生成式召回探索。凤巢三层 **Matching—粗排—精排** 与 eCPM 竞价为中国广告引擎教科书。
+2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。2025 **GRAB**（Generative Ranking for Ads at Baidu）以序列优先 Transformer 重构信息流 CTR，收入约 +3%；召回侧 **COBRA** 稀疏-稠密级联生成式召回在线转化显著提升。**文心** 继续服务创意与语义。凤巢 **Matching—粗排—精排** 与 eCPM 仍为中国程序化搜索标杆。
 
 ### 阶段小结
 
@@ -193,7 +194,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-定向 **1.0 固定位→2.0 CTR+人群→3.0 CTR+深度转化**（激活、付费、线索）。推荐同一套排序服务广告：**eCPM** 与体验分。2019 披露 **Deep oCPM**、TAC 全链路归因。2023 **Transformer 分钟级实时预测**；**AIGC 脚本/素材**；UBX/全域推广等 **自动化投放**。2025 **LONGER** 万级行为序列 CVR 精排；联邦学习与数据安全并行。客户价值优先于平台收入被媒体反复强调。
+定向 **1.0 固定位→2.0 CTR+人群→3.0 CTR+深度转化**（激活、付费、线索）。推荐同一套排序服务广告：**eCPM** 与体验分。2019 披露 **Deep oCPM**、TAC 全链路归因。2023 **Transformer 分钟级实时预测**；**AIGC** 与 **UBMax/UBMax Pro**（巨量营销智擎版）以「项目唯一性+产品粒度」托管投放，全域推广打通自然与付费流量。2025 **LONGER** 万序列 CVR 精排；联邦学习并行。客户价值与生意 ROI 对齐成为产品叙事核心。
 
 ### 阶段小结
 
@@ -210,7 +211,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-在线模型 **组件化→分布式分图异构（千亿稀疏 CPU + 超长序列 GPU）→Online Learning 分钟级更新**；双十一搜索点消 +10.47% 等案例。召回 **双塔→层次索引→PQ 全库→EM 深度索引**；统一检索平台对齐 eCPM。2025 **RQ-VAE 语义 ID + LLM 生成式召回**，TensorRT-LLM 降本；联盟 **DPO 多目标** 保点击提转化（UCVR +8%）。精排 **TensorBatch、XLA 算子融合** 降延迟。
+在线模型 **组件化→分布式分图异构（千亿稀疏 CPU + 超长序列 GPU）→Online Learning 分钟级更新**；双十一搜索点消 +10.47% 等案例。召回 **双塔→层次索引→PQ 全库→EM 深度索引**；统一检索平台对齐 eCPM。2025 搜索广告 **GRAM**（生成式检索对齐）以 Query/Product Code 一次 forward 完成召排，收入约 +2.46%；精排侧保留 **RQ-VAE 语义 ID** 与 TensorRT-LLM。联盟 **DPO** 多目标优化转化。京小通智能体对外服务商家。
 
 ### 阶段小结
 
@@ -223,7 +224,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 "十、拼多多（2015—）",
 """### 业务脉络
 
-2019 **多多搜索/多多场景**；低价白牌与 **全站推广**（2022 前后）合并付费与自然流量。营销书院教育商家；**多多进宝 CPS** 互补。
+2019 **多多搜索/多多场景**；**全站推广** 后 2024–2025 强化 **商品推广** 托管（净投产/净成交 oCPX，曝光计费统一搜推）。营销书院与 **多多进宝 CPS** 互补。
 
 ### 算法演进
 
@@ -244,7 +245,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 位置偏差、多位置 eCPM。KDD Cup **去偏** 与创意优选多模。机制链 **触发—创意优选—质量预估—机制设计**；eCPM = CTR×bid，扩展 CVR/交易额。国际化招聘披露 **强化学习、因果推断** 于外卖广告。LBS、时段、意图 query 是特征核心，非全网兴趣。
+O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 位置偏差、多位置 eCPM。KDD Cup **去偏** 与创意优选多模。机制链 **触发—创意优选—质量预估—机制设计**；eCPM = CTR×bid，扩展 CVR/交易额。2024–2025 **EGA/EGA-V2** 端到端生成式广告框架（RQ-VAE token、多 token 预测、token 级出价）在 LBS 推广通 A/B 显著提升 RPM/CTR/ROI，响应时延仅微增。LBS、时段、query 意图仍是特征核心。
 
 ### 阶段小结
 
@@ -278,7 +279,7 @@ O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 
 
 ### 算法演进
 
-花火 **选人模型、AI 选人（2025）** 基于 UP 历史与 15 类人群；商业与自然 **混排** 提质获量。效果侧 **CTR 预估、商业标签、创意中心 AIGC**；Insight Agent 投前洞察。库存低于短视频竞品； **ad load 克制** 换社区信任。双列/竖屏 Story 提升 CPM；**邀约广告、评论组件** 做转化。
+花火 **AI 选人（2025）** 基于 UP 与 15 类人群；2025 披露效果广告 AI 素材与洞察工具拉动收入，效果增速逾 50%。商业与自然 **混排** 提质获量；**AIGC 创意中心、Insight Agent** 降本。 **ad load 克制** 换社区信任；大开环电商对接淘天/京东/拼多多。
 
 ### 阶段小结
 
@@ -295,7 +296,7 @@ O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 
 
 ### 算法演进
 
-**oCPX/oCPM**；有效播放替代纯 CTR。链路召回—粗排 E&E—精排，**eCPM = pCTR×pCVR×bid×智能因子**。FM 分天、在线学习至 **ODL 分钟级深度学习**；稀疏大模型与算力调度。视频理解、创可贴 AI 定向。对比短视频， **库存与频次受内容时长约束**，模型强调库存预测（LSTM 等）。
+**奇炬** 平台整合品牌效果；**oCPX/oCPM** 以有效播放作转化 proxy。链路召回—粗排 E&E—精排，**eCPM** 含智能因子；**ODL 分钟级在线深度** 与稀疏大模型。视频理解、创可贴 AI 定向；库存 LSTM 预测仍是长视频约束。
 
 ### 阶段小结
 
@@ -312,7 +313,7 @@ O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 
 
 ### 算法演进
 
-搜索为核心广告场景；**oCPC/MCB/NoBid**；**省心智投** 自动拓词；**封面优选** 多封面 CTR。双塔对齐 **pSend**；多模态 OCR/对比学习。 **AIPS/MATES** 人群资产；多模态大模型进 CTR。全站智投跨场景预算；**低链接**，重搜索意图与内容相关性。
+搜索为核心；**首屏** 等高曝光位强调封面/标题 **oCPC/MCB/NoBid** 竞争。 **省心智投、封面优选** 自动化；**AIPS/MATES** 人群资产与多模态大模型 CTR。种草联盟连通淘天京东；全站智投跨场景预算。
 
 ### 阶段小结
 
@@ -329,7 +330,7 @@ O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 
 
 ### 算法演进
 
-**FITAC** 体验模型；**oCPC** 学习期点击计费、稳定期 pCTR×pCVR 竞争。DMP、RTA、种子人群、动态创意；反作弊传感器融合。2025 **鲸鸿万象、鲸灵 Agent** 智能投放。缺谷歌服务背景下 **自有设备流量** 为根基。
+**FITAC** 体验模型；**oCPC** 学习期点击计费、稳定期竞争。**鲸灵（鲸鸿万象）Agent**（2024–2025）对话式智能投放编排洞察—创意—出价。DMP/RTA/动态创意与反作弊；**Petal Ads** 出海。
 
 ### 阶段小结
 
@@ -346,7 +347,7 @@ O2O CTR 平台：**LR→FM/FFM→Wide&Deep→DIN/DIEN** 行为序列；**DPIN** 
 
 ### 算法演进
 
-胡宁路线：**由时间包断到人群分拆售卖**，个性化动态广告效率数倍。聚效 **DSP：检索、CTR、受众定向、PB 级日志**；统一购买全系产品广告位。接入京东、阿里、头条等广告主预算。 **360 智脑** 后素材生成探索。
+由包断到人群程序化；聚效 **DSP** 统一全系流量。**oCPX 2.0**（2024–2025）深化目标出价与无效点击过滤；**360 智脑** 素材生成。接入京东、阿里、头条等预算。
 
 ### 阶段小结
 
@@ -380,7 +381,7 @@ OTA 内推荐分发 + **腾讯等外投**； **广告纵横、星球号** 内容
 
 ### 算法演进
 
-2016 个性化推荐佣金增量披露； **LSTM+Embedding 库存预估**；自动热点：NLP→召回→CTR MLP→NLG。外投 **DMP、Lookalike**；偏 **ROI/唤醒** 非站内 RTB 主业。
+集团 **Eagle** 搜广推中台统一召回—粗排—精排 DAG 编排；酒店 **UnifiedPB+填充引擎** 支撑广告混排。 **LSTM 库存预估**、热点 NLP→CTR→NLG；外投 DMP/Lookalike 偏唤醒 ROI。
 
 ### 阶段小结
 
@@ -522,9 +523,9 @@ def build_short() -> str:
 
 ## 全球科技巨头
 
-**Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max；算法 LR→DNN，智能出价 Target CPA/ROAS，Privacy Sandbox 应对 Cookie 退潮。
+**Google** AdWords/AdSense→质量分→PMax；2025–2026 **AI Max** 搜索/购物一键扩展 query 与落地页，AI Brief 用 Gemini 约束话术。
 
-**Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；FBX 再营销、Instagram/Reels 接力；**GEM、Lattice** 大模型统一多目标排序；ATT 后重转化建模。
+**Meta** Feed 原生；**Andromeda** 检索 10⁴ 容量扩容 + **GEM** 排序统一多目标；Lattice 前段延伸；ATT 后转化建模。
 
 **Microsoft** 以 Bing 搜索广告+**LinkedIn B2B** 职业定向为主，Copilot/Azure AI 辅助创意与自动化。
 
@@ -532,21 +533,21 @@ def build_short() -> str:
 
 ## 中国搜索与社交
 
-**百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC、文心增强。
+**百度凤巢**→深度学习 OCPC；2025 **GRAB** 生成式排序 + **COBRA** 生成式召回。
 
-**腾讯** 广点通→朋友圈→**AMS**；多嵌入/AME 精排、长序列 TIN、混元妙思；体验克制 ad load。
+**腾讯 AMS**；**广告投放 3.0**（新广告 ID）+ **LFM4Ads** 基础大模型；长序列/混元创意。
 
-**阿里妈妈** 直通车/钻展/淘客→无线推荐→**DIN/MLR**；OCPM、BCB/MCB 自动出价、跨渠道预算、广告大模型。
+**阿里妈妈** DIN/MLR→**URM** 召回大模型、**MIM** 多模态兴趣；OCPM/自动出价。
 
-**字节巨量引擎** 推荐即广告；定向 1.0—3.0 深度转化；Transformer 分钟级反馈、AIGC、**LONGER** 万序列 CVR。
+**字节巨量** **UBMax Pro** 智擎版托管 + **LONGER** 万序列；全域推广协同自然流量。
 
 ## 电商与本地生活
 
-**京东京准通** 分图异构千亿参数、Online Learning、**LLM 生成式召回**、DPO 多目标。
+**京东** **GRAM** 召排一体 Code 对齐 + Online Learning；京小通 Agent。
 
-**拼多多** 全站推广与净投产比 oCPX，托管式成交优化。
+**拼多多** 全站/ **商品推广** 净投产 oCPX 托管。
 
-**美团推广通** LBS+query，DIN/DIEN、去偏与多位置 eCPM。
+**美团** **EGA-V2** 端到端生成式 LBS 广告；DIN/DIEN 去偏。
 
 **唯品会 OTD** 站内外 SDPA/RTA，DMP 融合腾讯标签。
 
@@ -554,21 +555,21 @@ def build_short() -> str:
 
 **快手磁力** eCPM+UEQ+GPM；**GAVE/CBD** 生成式出价。
 
-**B站** 花火商单+效果混排，AI 选人，大开环电商。
+**B站** 2025 AI 选人/素材，效果 +50% 档披露。
 
-**爱奇艺** oCPX、有效播放、ODL 在线深度。
+**爱奇艺奇炬** oCPX、有效播放、ODL 在线深度。
 
-**小红书聚光** 搜索种草，oCPC/MCB，人群 AIPS。
+**小红书** **首屏** 位搜索种草，oCPC/MCB，AIPS 人群。
 
 ## 其他
 
-**华为鲸鸿** oCPC、Petal 出海、鲸灵 Agent。
+**华为鲸鸿** oCPC、Petal、**鲸灵** Agent 智能投放。
 
-**360** MediaV RTB 程序化。
+**360** RTB、**oCPX 2.0**。
 
 **滴滴** 车载媒介+LBS oCPX。
 
-**携程** 库存 LSTM、外投 ROI。
+**携程 Eagle** 搜广推中台 + 库存 LSTM、外投 ROI。
 
 **趣头条** 下沉 oCPC+RTA（已退市）。
 
@@ -614,7 +615,7 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
 
 
 def main() -> None:
-    today = date.today().isoformat()
+    today = os.environ.get("SUMMARY_DATE", date.today().isoformat())
     full = build_full()
     med = build_medium()
     short = build_short()
