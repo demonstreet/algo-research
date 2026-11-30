@@ -65,7 +65,7 @@ COMPANIES: list[tuple[str, str, str]] = [
 "一、Google（1998—）",
 """### 业务脉络
 
-Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。隐私维度上，**Privacy Sandbox**、话题 API 与减弱第三方 Cookie 推动转化建模依赖第一方与建模聚合。
+Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025年 **AI Max for Search** 与 PMax 渠道级报表、否定词与素材级指标增强广告主可控性。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
 
 ### 算法演进
 
@@ -78,9 +78,9 @@ Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；
 | 2000–2005 | 关键词 CPC、PageRank 有机分置 |
 | 2006–2012 | 质量分、AdSense、移动 AdMob |
 | 2013–2018 | 自动化出价、UAC、Shopping |
-| 2019–2026 | Privacy Sandbox、PMax、生成式素材辅助 |
+| 2019–2026 | PMax、AI Max、生成式素材；Sandbox 多数 API 退役 |
 """,
-"""Google 2000年 **AdWords** 以关键词拍卖商业化搜索，2003年 **AdSense** 扩展至联盟。2006年起 **Ad Rank = 出价×质量分**，质量分绑定预期 CTR 与相关性，广告主不能单靠高价占位。收购 DoubleClick、YouTube 后形成搜索+展示+视频闭环；**智能出价**将 Target CPA/ROAS 下沉至拍卖层。算法从 LR 特征工程演进到 **DNN/Wide&Deep**，YouTube 强调观看序列多目标。Privacy Sandbox 与 Cookie 受限背景下，第一方数据与实验驱动迭代仍是核心。阶段：关键词时代→质量分与移动→自动化投放→隐私时代的建模广告。
+"""Google 2000年 **AdWords** 以关键词拍卖商业化搜索，2003年 **AdSense** 扩展至联盟。2006年起 **Ad Rank = 出价×质量分**，质量分绑定预期 CTR 与相关性，广告主不能单靠高价占位。收购 DoubleClick、YouTube 后形成搜索+展示+视频闭环；**智能出价**将 Target CPA/ROAS 下沉至拍卖层。算法从 LR 特征工程演进到 **DNN/Wide&Deep**，YouTube 强调观看序列多目标。2025年 **AI Max** 强化搜索自动化；多数 Privacy Sandbox API 退役后，第一方数据与实验驱动迭代仍是核心。阶段：关键词时代→质量分与移动→自动化投放→AI Max 与建模测量时代。
 """
 ),
 (
@@ -176,13 +176,13 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。近年 **文心大模型** 融入创意、语义理解与生成式召回探索。凤巢三层 **Matching—粗排—精排** 与 eCPM 竞价为中国广告引擎教科书。
+2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。2023—2025 搜索广告落地 **「模型即索引、生成即检索」** 生成式定向；推荐侧 **GRAB** 生成式排序（2025年4月）用 Causal Transformer 序列建模替换部分离散特征精排，披露 AUC 约 +2‰、收入 +2.5%。**文心** 接入创意、语义理解与生成式召回；**AI 原生营销** 单列营收加速。凤巢三层 **Matching—粗排—精排** 与 eCPM 竞价为中国广告引擎教科书。
 
 ### 阶段小结
 
 搜索广告教科书在中国大陆的 **首发大规模 CTR 工程化**；当前并进 **大模型 + OCPC 全链路**。
 """,
-"""2009 **凤巢** 替代竞价排名；**CTR 预估** 首日 +30% 收入。算法栈 LR→DNN→GPU PaddleBox；**MOBIUS** 召回优化 RPM；**oCPC** 覆盖搜索与信息流；百青藤联盟共用训练。**文心** 接入创意与语义。凤巢 Matching/粗排/精排 + eCPM 是中国程序化搜索广告标杆。阶段：竞价排名→凤巢质量度→深度学习 OCPC→大模型增强。
+"""2009 **凤巢** 替代竞价排名；**CTR 预估** 首日 +30% 收入。算法栈 LR→DNN→GPU PaddleBox；**MOBIUS** 召回优化 RPM；**oCPC** 覆盖搜索与信息流；百青藤联盟共用训练。2025 **GRAB** 生成式排序与生成式搜索定向落地；**文心** 创意与语义增强。凤巢 Matching/粗排/精排 + eCPM 是中国程序化搜索广告标杆。阶段：竞价排名→凤巢质量度→深度学习 OCPC→生成式 GRAB/定向。
 """
 ),
 (
@@ -522,7 +522,7 @@ def build_short() -> str:
 
 ## 全球科技巨头
 
-**Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max；算法 LR→DNN，智能出价 Target CPA/ROAS，Privacy Sandbox 应对 Cookie 退潮。
+**Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max 与 **AI Max**；算法 LR→DNN，智能出价 Target CPA/ROAS，2025 多数 Privacy Sandbox API 退役后重第一方与建模测量。
 
 **Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；FBX 再营销、Instagram/Reels 接力；**GEM、Lattice** 大模型统一多目标排序；ATT 后重转化建模。
 
@@ -532,7 +532,7 @@ def build_short() -> str:
 
 ## 中国搜索与社交
 
-**百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC、文心增强。
+**百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC；2025 **GRAB** 生成式排序与生成式搜索定向、文心 AI 原生营销。
 
 **腾讯** 广点通→朋友圈→**AMS**；多嵌入/AME 精排、长序列 TIN、混元妙思；体验克制 ad load。
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-本文精编版节选自主版本（约两万字）与中等篇幅版（约万字），覆盖相同21家公司。若需按公司检索，可在仓库 `input/` 目录查看历次自动化任务的原始检索提示。时间范围截至2026年初公开信息。
+本文精编版节选自主版本（约两万字）与中等篇幅版（约万字），覆盖相同21家公司。若需按公司检索，可在仓库 `input/` 目录查看历次自动化任务的原始检索提示。时间范围截至2026年11月公开信息（含 Google Privacy Sandbox 调整、Meta GEM、百度 GRAB、快手 GAVE/CBD 等）。
 
 ## 对中国平台的补充对照
 
