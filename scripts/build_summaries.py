@@ -524,7 +524,7 @@ def build_short() -> str:
 
 **Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max 与 **AI Max**；算法 LR→DNN，智能出价 Target CPA/ROAS，2025 多数 Privacy Sandbox API 退役后重第一方与建模测量。
 
-**Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；**Andromeda** 检索与 **GEM/Lattice** 大模型统一排序；ATT 后重转化建模。
+**Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；**Andromeda** 检索与 **GEM/Lattice** 大模型统一排序，**GenRecs** 语义 token 缓解冷启动；ATT 后重转化建模。
 
 **Microsoft** 以 Bing 搜索广告+**LinkedIn B2B** 职业定向为主，Copilot/Azure AI 辅助创意与自动化。
 
