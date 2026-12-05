@@ -603,7 +603,7 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
             "国内媒体深度稿可参考雷峰网《中国广告引擎简史》等。",
         ]
         i = 0
-        while char_count_plain(text) < lo:
+        while char_count_plain(text) < lo and i < 8:
             text += pads[i % len(pads)]
             i += 1
     return text
