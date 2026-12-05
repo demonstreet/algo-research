@@ -91,13 +91,13 @@ Facebook 2007年在 **News Feed** 试水广告，2009–2012年移动端滞后�
 
 ### 算法演进
 
-早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024 **Andromeda** 召回引擎以 MTIA 与 Grace Hopper 共设计，将检索模型复杂度提升约四个数量级；2025 起第二代 Andromeda 为各广告路由至 **专家子模型**，每秒评分超十亿候选，Facebook 转化累计约 +2.4%。2024–2026 **GEM（Generative Ads Recommendation）** 与 **Meta Lattice** 以 LLM 规模统一模型跨目标与版位泛化；公开披露 GEM 在 Feed 转化约 +5%，2026 年 GEM 中央基座宣称转化最高约 +18.9%、CTR 约 +12%，并通过知识蒸馏同步至各 surface。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
+早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024 **Andromeda** 召回引擎以 MTIA 与 Grace Hopper 共设计，将检索模型复杂度提升约四个数量级；2025 起第二代 Andromeda 为各广告路由至 **专家子模型**，每秒评分超十亿候选，Facebook 转化累计约 +2.4%。2024–2026 **GEM（Generative Ads Recommendation）** 与 **Meta Lattice** 以 LLM 规模统一模型跨目标与版位泛化；公开披露 GEM 在 Feed 转化约 +5%，2026 年 GEM 中央基座宣称转化最高约 +18.9%、CTR 约 +12%，并通过知识蒸馏同步至各 surface。同年 **GenRecs Tokenization** 以可组合语义 token 表示广告与商品，配合 GEM 约 +0.35% 转化，并支撑 **GenRecs** 用 LLM 联合推理内容语义与用户偏好、缓解新广告冷启动。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
 
 ### 阶段小结
 
 Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排序模型（Lattice/GEM）** 与 **短视频/Reels 库存**；隐私约束使第一方事件与建模 ROI 成为优化核心。
 """,
-"""Meta 广告主线是 **News Feed 原生**：2007起步，2012后移动 Feed 扭转颓势，2013 **FBX 再营销** 进 Feed。定向依赖社交图谱、兴趣、**Lookalike**；拍卖重预估总价值而非纯出价。Instagram/Reels 接力库存；**Audience Network** 外溢。算法上反馈（隐藏、举报）调相关性；2024 **Andromeda** 升级检索复杂度，2025+ 专家路由检索；**GEM/Lattice** 以 LLM 规模统一排序并蒸馏至多 surface。ATT 后强调转化建模与 AEM。阶段：桌面→移动原生→程序化再营销→Andromeda+GEM 大模型排序与隐私测量。
+"""Meta 广告主线是 **News Feed 原生**：2007起步，2012后移动 Feed 扭转颓势，2013 **FBX 再营销** 进 Feed。定向依赖社交图谱、兴趣、**Lookalike**；拍卖重预估总价值而非纯出价。Instagram/Reels 接力库存；**Audience Network** 外溢。算法上反馈（隐藏、举报）调相关性；2024 **Andromeda** 升级检索，2025+ 专家路由；**GEM/Lattice** LLM 规模统一排序并蒸馏；**GenRecs Tokenization** 语义 token 缓解新广告冷启动。ATT 后强调转化建模与 AEM。阶段：桌面→移动原生→程序化再营销→Andromeda+GEM+GenRecs 与隐私测量。
 """
 ),
 (
