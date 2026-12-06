@@ -65,7 +65,7 @@ COMPANIES: list[tuple[str, str, str]] = [
 "一、Google（1998—）",
 """### 业务脉络
 
-Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025年 **AI Max for Search** 与 PMax 渠道级报表、否定词与素材级指标增强广告主可控性。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
+Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS），2026 年 9 月起 ACA 与广告系列级 broad match 将自动升级至 AI Max，DSA 自动升级顺延至 2027 年 2 月。PMax 渠道级报表、否定词与素材级指标增强可控性。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
 
 ### 算法演进
 
@@ -522,7 +522,7 @@ def build_short() -> str:
 
 ## 全球科技巨头
 
-**Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max 与 **AI Max**；算法 LR→DNN，智能出价 Target CPA/ROAS，2025 多数 Privacy Sandbox API 退役后重第一方与建模测量。
+**Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max 与 **AI Max**（2026 走出 beta，DSA/ACA 分批自动升级）；算法 LR→DNN，智能出价 Target CPA/ROAS，Privacy Sandbox 多数 API 退役后重第一方与建模测量。
 
 **Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；**Andromeda** 检索与 **GEM/GenRecs** 大模型统一排序；ATT 后重转化建模。
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月5日公开披露，本轮任务已联网复核 Meta GEM/Andromeda、Google AI Max、阿里 AIGB-Pearl 等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月6日公开披露，本轮已联网复核 Google AI Max 退出 beta 与 DSA/ACA 升级时间表、Meta 2026 代 GEM/Andromeda、百度 GRAB 论文指标、阿里 NEZHA/AIGB-Pearl、腾讯 GPR（KDD'26）、字节 GEAR/LONGER 等节点。
 """
 
 
