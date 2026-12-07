@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月6日公开披露，本轮已联网复核 Google AI Max 退出 beta 与 DSA/ACA 升级时间表、Meta 2026 代 GEM/Andromeda、百度 GRAB 论文指标、阿里 NEZHA/AIGB-Pearl、腾讯 GPR（KDD'26）、字节 GEAR/LONGER 等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月7日公开披露，本轮已联网复核 Google ACA/广义匹配 2026 年 9 月自动升级 AI Max、DSA 延至 2027 年 2 月、Meta 2026 代 GEM（转化最高约 +18.9%）与 Andromeda 专家路由、百度 GRAB（arXiv/CTR +3.49%）、阿里 GFlowGR/NEZHA/VALUE（大盘消耗约 +8%）、腾讯 LEADRE（VLDB）与 GPR（KDD'26 微信视频号全量）等节点。
 """
 
 
