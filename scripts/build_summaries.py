@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月7日公开披露，本轮已联网复核 Google ACA/广义匹配 2026 年 9 月自动升级 AI Max、DSA 延至 2027 年 2 月、Meta 2026 代 GEM（转化最高约 +18.9%）与 Andromeda 专家路由、百度 GRAB（arXiv/CTR +3.49%）、阿里 GFlowGR/NEZHA/VALUE（大盘消耗约 +8%）、腾讯 LEADRE（VLDB）与 GPR（KDD'26 微信视频号全量）等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月7日公开披露（UTC 16:30 定时任务联网复核），已核对 Google AI Max 与 Ad Rank 官方帮助文档、Meta GEM/Andromeda/GenRecs 工程博客、腾讯 LEADRE（VLDB'25）与 GPR（KDD'26/微信视频号全量）、阿里 GFlowGR/NEZHA/VALUE 与 AIGB-R1、百度 GRAB（arXiv CTR +3.49%）、字节抖音 GEAR 生成式召回、快手 GAVE 全量部署（平台广告收入 +3%）等节点。
 """
 
 
