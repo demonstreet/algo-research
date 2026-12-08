@@ -583,7 +583,10 @@ def build_short() -> str:
 
 
 def short_reading_note(today: str) -> str:
-    return f"\n\n（信息截至 {today} UTC 22:01 定时任务联网复核。）\n"
+    from datetime import datetime, timezone
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    return f"\n\n（信息截至 {now} UTC 定时任务联网复核。）\n"
 
 
 def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
