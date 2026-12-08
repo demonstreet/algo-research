@@ -578,8 +578,12 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至2026年12月7日公开披露（UTC 16:30 定时任务联网复核），已核对 Google AI Max 与 Ad Rank 官方帮助文档、Meta GEM/Andromeda/GenRecs 工程博客、腾讯 LEADRE（VLDB'25）与 GPR（KDD'26/微信视频号全量）、阿里 GFlowGR/NEZHA/VALUE 与 AIGB-R1、百度 GRAB（arXiv CTR +3.49%）、字节抖音 GEAR 生成式召回、快手 GAVE 全量部署（平台广告收入 +3%）等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线、Meta GEM/Andromeda/GenRecs、腾讯 LEADRE（VLDB）与 GPR（KDD/微信视频号全量）、阿里 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 GEAR、快手 GAVE（平台广告收入 +3%）等节点。
 """
+
+
+def short_reading_note(today: str) -> str:
+    return f"\n\n（信息截至 {today} 定时任务联网复核。）\n"
 
 
 def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
@@ -613,7 +617,7 @@ def main() -> None:
     today = date.today().isoformat()
     full = build_full()
     med = build_medium()
-    short = build_short()
+    short = build_short().rstrip() + short_reading_note(today)
 
     # Pad full version if slightly short
     full = pad_or_trim(full, 19000, 20000, "full")
