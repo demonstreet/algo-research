@@ -583,7 +583,7 @@ def build_short() -> str:
 
 
 def short_reading_note(today: str) -> str:
-    return f"\n\n（信息截至 {today} UTC 21:30 定时任务联网复核。）\n"
+    return f"\n\n（信息截至 {today} UTC 22:01 定时任务联网复核。）\n"
 
 
 def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
