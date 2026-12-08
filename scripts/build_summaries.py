@@ -65,7 +65,7 @@ COMPANIES: list[tuple[str, str, str]] = [
 "一、Google（1998—）",
 """### 业务脉络
 
-Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 仍计划于 **2026 年 9 月** 自动升级至 AI Max；**DSA** 自动迁移延至 **2027 年 2 月**——2026 年 6 月起恢复新建 DSA 以支持对照实验，2027 年初停止新建后于 2 月启动剩余 DSA 的一键自动升级。PMax 渠道级报表、否定词与素材级指标增强可控性。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
+Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 于 **2026 年 9 月 1 日至 9 月 30 日** 分阶段自动升级至 AI Max（新版 API 在 9 月 1 日后移除旧实体）；**DSA** 自动迁移延至 **2027 年 2 月**——2026 年 6 月 15 日起恢复新建 DSA 以支持对照实验，2027 年 1 月停止新建后于 2 月启动剩余 DSA 的一键自动升级。PMax 渠道级报表、否定词与素材级指标增强可控性。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
 
 ### 算法演进
 
@@ -176,13 +176,13 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。2023—2025 搜索广告落地 **「模型即索引、生成即检索」** 生成式定向；推荐侧 **GRAB** 生成式排序（2025年4月全量）用三层架构（离散特征—连续 Token—Causal Transformer）端到端 CTR 预估，KV-cache 与序列打包降延迟；线上披露 CTR 约 +3.49%、CPM/收入约 +3.05%，推理成本与既有 DLRM 基本持平。**文心** 接入创意、语义理解与生成式召回；**AI 原生营销** 单列营收加速。凤巢三层 **Matching—粗排—精排** 与 eCPM 竞价为中国广告引擎教科书。
+2009 张栋加盟，**凤巢 CTR 预估** A/B 当日收入 +30%，被视为中国工业界 **大规模 ML 广告** 里程碑。稀疏 **LR→DNN（Abacus/Mio）**、**GPU 分布式训练（PaddleBox）**、召回 **MOBIUS** 联合优化相关性与 CPM； **oCPC/oCPX** 信息流与搜索自动出价。ANN/MIPS 召回商用；**原生广告、百青藤** 联盟共用训练栈。2023—2025 搜索广告落地 **「模型即索引、生成即检索」** 生成式定向；推荐侧 **GRAB** 生成式排序（2025年4月全量）用三层架构（离散特征—连续 Token—**CamA 因果动作感知多通道注意力** 的 Causal Transformer）端到端 CTR 预估，KV-cache 与序列打包降延迟；线上披露 CTR 约 +3.49%、CPM/收入约 +3.05%（arXiv:2602.01865），推理成本与既有 DLRM 基本持平。**文心** 接入创意、语义理解与生成式召回；**AI 原生营销** 单列营收加速。凤巢三层 **Matching—粗排—精排** 与 eCPM 竞价为中国广告引擎教科书。
 
 ### 阶段小结
 
 搜索广告教科书在中国大陆的 **首发大规模 CTR 工程化**；当前并进 **大模型 + OCPC 全链路**。
 """,
-"""2009 **凤巢** 替代竞价排名；**CTR 预估** 首日 +30% 收入。算法栈 LR→DNN→GPU PaddleBox；**MOBIUS** 召回优化 RPM；**oCPC** 覆盖搜索与信息流；百青藤联盟共用训练。2025 **GRAB** 生成式排序全量（CTR/CPM 约 +3% 级）与生成式搜索定向落地；**文心** 创意与语义增强。凤巢 Matching/粗排/精排 + eCPM 是中国程序化搜索广告标杆。阶段：竞价排名→凤巢质量度→深度学习 OCPC→生成式 GRAB/定向。
+"""2009 **凤巢** 替代竞价排名；**CTR 预估** 首日 +30% 收入。算法栈 LR→DNN→GPU PaddleBox；**MOBIUS** 召回优化 RPM；**oCPC** 覆盖搜索与信息流；百青藤联盟共用训练。2025 **GRAB/CamA** 生成式排序全量（CTR/CPM 约 +3% 级）与生成式搜索定向落地；**文心** 创意与语义增强。凤巢 Matching/粗排/精排 + eCPM 是中国程序化搜索广告标杆。阶段：竞价排名→凤巢质量度→深度学习 OCPC→生成式 GRAB/定向。
 """
 ),
 (
@@ -532,7 +532,7 @@ def build_short() -> str:
 
 ## 中国搜索与社交
 
-**百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC；2025 **GRAB** 生成式排序（CTR +3.49%）与生成式搜索定向、文心 AI 原生营销。
+**百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC；2025 **GRAB/CamA** 生成式排序（CTR +3.49%）与生成式搜索定向、文心 AI 原生营销。
 
 **腾讯** 广点通→**AMS**；混元展示生成式召回、**LEADRE/GPR** 全量；长序列与体验克制 ad load。
 
@@ -583,7 +583,7 @@ def build_short() -> str:
 
 
 def short_reading_note(today: str) -> str:
-    return f"\n\n（信息截至 {today} 定时任务联网复核。）\n"
+    return f"\n\n（信息截至 {today} UTC 21:30 定时任务联网复核。）\n"
 
 
 def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
