@@ -451,9 +451,9 @@ def engineering_addon(title: str) -> str:
 def industry_addon(title: str, focus: str) -> str:
     short = title.split("、")[-1].split("（")[0]
     return f"""
-### 产品矩阵与代表广告形态
+### 产品与计费形态
 
-围绕 {focus}，{short} 通常同时运营 **品牌合约、效果竞价、联盟/DSP、达人内容** 中的一项或多项。计费模式历史上从 **CPM/CPT 包断** 迁移到 **CPC、CPV、oCPX**；同一广告位往往支持竞价与保量合约 **混售**（PDB/PD），底层需 **流量价值预估** 做供给侧选择。素材侧，静态图文→短视频→直播→ **AIGC 批量衍生**；投放侧，手动定向→ **自动扩量/智能定向**→ **全域托管**。上述变化在 {short} 的财报电话会中多被归结为「提升广告主 ROI」与「优化 eCPM/ARPU」，其背后均为算法对 **pCTR、pCVR、出价、体验惩罚项** 的联合估计。
+{short} 以 **{focus}** 为流量主线，产品线覆盖品牌合约、效果竞价与联盟/DSP 的子集；计费由 CPM/CPT 迁向 **CPC/oCPX**，竞价与保量常混售。素材与投放分别走向 **AIGC 衍生** 与 **智能/全域托管**，排序层统一估计 **pCTR、pCVR、出价与体验项**。
 """
 
 
@@ -593,12 +593,30 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
     n = char_count_plain(text)
     print(f"{label}: {n} chars (target {lo}-{hi})")
     if n > hi:
-        note = "\n\n（全文略作删节以控制篇幅，完整论述见仓库同日主版本。）"
+        # Shrink repeated boilerplate before dropping sections
+        shrink = (
+            "### 产品与计费形态\n\n",
+            "素材与投放分别走向 **AIGC 衍生** 与 **智能/全域托管**，排序层统一估计 **pCTR、pCVR、出价与体验项**。",
+            "推荐与广告排序常同源，训练标签随业务从 **CTR 延伸至 CVR、ROI、LTV**。隐私合规后，归因与人群扩展更依赖 **第一方数据与闭环交易**。",
+        )
+        for phrase in shrink:
+            if char_count_plain(text) <= hi:
+                break
+            text = text.replace(phrase, "", 1)
+        note = "\n\n（篇幅控制：部分重复性工程说明已压缩。）"
         while char_count_plain(text) > hi:
             text = text[: max(0, len(text) - 400)]
-            last = text.rfind("\n## ")
+            last = text.rfind("\n### 产品与计费")
             if last > 0 and char_count_plain(text[:last]) >= lo:
                 text = text[:last]
+            else:
+                last = text.rfind("\n## ")
+                if last > 0 and char_count_plain(text[:last]) >= lo:
+                    text = text[:last]
+                else:
+                    break
+        if char_count_plain(text) > hi:
+            text = text[: int(len(text) * hi / n)]
         text = text.rstrip() + note
         n = char_count_plain(text)
         print(f"{label} after trim: {n}")
