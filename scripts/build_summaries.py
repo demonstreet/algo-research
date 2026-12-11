@@ -643,7 +643,16 @@ def main() -> None:
     # Pad full version if slightly short
     full = pad_or_trim(full, 19000, 20000, "full")
     med = pad_or_trim(med, 9500, 10000, "medium")
-    short = pad_or_trim(short, 1800, 2000, "short")
+    # Short version: trim only the reading note block if slightly over limit
+    sn = char_count_plain(short)
+    if sn > 2000:
+        marker = "## 阅读说明"
+        if marker in short:
+            head = short.split(marker)[0].rstrip()
+            short = head + "\n\n（精编版完整阅读说明与万字长文见同日 `output/summary_*_19000.md` / `_9500.md`。）\n" + short_reading_note(today)
+        short = pad_or_trim(short, 1800, 2000, "short")
+    elif sn < 1800:
+        short = pad_or_trim(short, 1800, 2000, "short")
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"summary_{today}_19000.md").write_text(full, encoding="utf-8")
