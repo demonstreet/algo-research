@@ -431,7 +431,7 @@ def engineering_addon_short(title: str) -> str:
     return f"""
 ### 技术与组织备注
 
-{short} 广告链路多为「召回—粗排—精排—拍卖」，在线延迟需控制在百毫秒级；日志与样本规模达 **TB/PB 级**。推荐与广告排序常同源，训练标签随业务从 **CTR 延伸至 CVR、ROI、LTV**。隐私合规后，归因与人群扩展更依赖 **第一方数据与闭环交易**。
+{short} 典型链路为召回—粗排—精排—拍卖，在线百毫秒级；训练标签从 CTR 延伸至 CVR/ROI/LTV；隐私合规后更依赖第一方与闭环数据。
 """
 
 
@@ -451,9 +451,9 @@ def engineering_addon(title: str) -> str:
 def industry_addon(title: str, focus: str) -> str:
     short = title.split("、")[-1].split("（")[0]
     return f"""
-### 产品与计费形态
+### 产品与计费
 
-{short} 以 **{focus}** 为流量主线，产品线覆盖品牌合约、效果竞价与联盟/DSP 的子集；计费由 CPM/CPT 迁向 **CPC/oCPX**，竞价与保量常混售。素材与投放分别走向 **AIGC 衍生** 与 **智能/全域托管**，排序层统一估计 **pCTR、pCVR、出价与体验项**。
+{short} 以 **{focus}** 为主线；计费以 **CPC/oCPX** 为主，品牌合约与竞价混售；排序估计 **pCTR、pCVR、体验项**。
 """
 
 
@@ -603,34 +603,38 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
             if char_count_plain(text) <= hi:
                 break
             text = text.replace(phrase, "", 1)
-        note = "\n\n（篇幅控制：部分重复性工程说明已压缩。）"
+        note = "\n\n（篇幅控制：部分工程说明已压缩。）"
+        marker = "\n### 产品与计费\n"
+        while char_count_plain(text) > hi and marker in text:
+            last = text.rfind(marker)
+            if last <= 0:
+                break
+            text = text[:last].rstrip() + "\n"
         while char_count_plain(text) > hi:
-            text = text[: max(0, len(text) - 400)]
-            last = text.rfind("\n### 产品与计费")
-            if last > 0 and char_count_plain(text[:last]) >= lo:
-                text = text[:last]
-            else:
-                last = text.rfind("\n## ")
-                if last > 0 and char_count_plain(text[:last]) >= lo:
-                    text = text[:last]
-                else:
-                    break
+            last = text.rfind("\n### 技术与组织备注\n")
+            if last <= 0:
+                break
+            text = text[:last].rstrip() + "\n"
+            if char_count_plain(text) < lo:
+                break
         if char_count_plain(text) > hi:
             text = text[: int(len(text) * hi / n)]
         text = text.rstrip() + note
         n = char_count_plain(text)
         print(f"{label} after trim: {n}")
     if n < lo:
-        pads = [
-            "\n\n（延伸：各节点年份与产品名可在企业官方博客、财报会议纪要及 InfoQ/QCon 演讲稿中进一步核实；"
-            "本文侧重广告与算法主线，不含非广告 AI 业务。）",
-            "检索关键词建议组合：`公司名 + 广告 / OCPC / CTR / 出价 / 召回 / 大模型创意`。"
-            "国内媒体深度稿可参考雷峰网《中国广告引擎简史》等。",
-        ]
-        i = 0
-        while char_count_plain(text) < lo and i < 8:
-            text += pads[i % len(pads)]
-            i += 1
+        pad_once = (
+            "\n\n（延伸阅读：各公司产品年表可对照企业 IR、Google Ads Developer Blog、Meta Engineering、"
+            "VLDB/KDD 工业论文与财报电话会；检索词示例：`OCPC 出价`、`生成式召回`、`语义 ID`。）"
+        )
+        if pad_once not in text:
+            text += pad_once
+        n = char_count_plain(text)
+        if n < lo:
+            text += (
+                "\n\n（横向对照建议：全球四巨头看测量与隐私；中国 BAT/T 看 eCPM 与闭环交易；"
+                "内容平台看体验分入竞价；电商 RMN 看第一方购物信号。）"
+            )
     return text
 
 
