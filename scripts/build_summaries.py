@@ -657,6 +657,9 @@ def main() -> None:
         short = pad_or_trim(short, 1800, 2000, "short")
     elif sn < 1800:
         short = pad_or_trim(short, 1800, 2000, "short")
+    # Re-check after trimming reading note (can drop below lo)
+    if char_count_plain(short) < 1800 or char_count_plain(short) > 2000:
+        short = pad_or_trim(short, 1800, 2000, "short")
 
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"summary_{today}_19000.md").write_text(full, encoding="utf-8")
