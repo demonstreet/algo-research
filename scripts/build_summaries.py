@@ -91,7 +91,7 @@ Facebook 2007年在 **News Feed** 试水广告，2009–2012年移动端滞后�
 
 ### 算法演进
 
-早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024 **Andromeda** 召回引擎以 MTIA 与 Grace Hopper 共设计，将检索模型复杂度提升约四个数量级；2025 起第二代 Andromeda 为各广告路由至 **专家子模型**，每秒评分超十亿候选，Facebook 转化累计约 +2.4%。2026 年第二季度 Meta 披露排序升级带来 Facebook **广告点击约 +8.3%、转化约 +15.7%** 的同比改善（全投放系统的一部分）。2024–2026 **GEM（Generative Ads Recommendation）** 与 **Meta Lattice** 以 LLM 规模统一模型跨目标与版位泛化；公开披露 GEM 在 Feed 转化约 +5%，2026 年 GEM 中央基座宣称转化最高约 +18.9%、CTR 约 +12%，并通过知识蒸馏同步至各 surface。同年 **GenRecs Tokenization** 以可组合语义 token 表示广告与商品，配合 GEM 约 +0.35% 转化，并支撑 **GenRecs** 用 LLM 联合推理内容语义与用户偏好、缓解新广告冷启动；2026 年第三季度 **GenRecs 生成式检索** 扩至 Facebook Feed，目标人群转化近 **+2%**；同期新一代 **Andromeda** 在算力不变下将检索模型复杂度再提约 **10×**（检索阶段评分吞吐达每秒十亿级候选），Facebook 转化约 **+1.37%**、Instagram Reels 约 **+0.24%**（Meta Business 2026 年 10 月披露）。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
+早期定向依赖 **社交图谱、兴趣与 Lookalike**；排序采用 **VCG/GSP 变体拍卖**，强调预估转化而非纯点击。2015年前后 **移动 Sponsored Pages** 靠兴趣定向拉动机广告收入跃升。反馈信号（隐藏、举报、停留）进入相关性模型。2023年起公开 **机器学习** 解释「为何看到此广告」，模型融合站内外行为。2024 **Andromeda** 召回引擎以 MTIA 与 Grace Hopper 共设计，将检索模型复杂度提升约四个数量级；2025 起第二代 Andromeda 为各广告路由至 **专家子模型**，每秒评分超十亿候选，Facebook 转化累计约 +2.4%。2026 年第二季度 Meta 披露排序升级带来 Facebook **广告点击约 +8.3%、转化约 +15.7%** 的同比改善（全投放系统的一部分）。2024–2026 **GEM（Generative Ads Recommendation）** 与 **Meta Lattice** 以 LLM 规模统一模型跨目标与版位泛化；公开披露 GEM 在 Feed 转化约 +5%，2026 年 GEM 中央基座宣称转化最高约 +18.9%、CTR 约 +12%，并通过知识蒸馏同步至各 surface。同年 **GenRecs Tokenization** 以可组合语义 token 表示广告与商品，配合 GEM 约 +0.35% 转化，并支撑 **GenRecs** 用 LLM 联合推理内容语义与用户偏好、缓解新广告冷启动；2026 年第三季度 **GenRecs 生成式检索** 扩至 Facebook Feed，目标人群转化近 **+2%**；**GEM** 排序扩至更多版位，站外转化广告约 **+1.7%**、应用广告转化约 **+9.6%**（Q3 2026 业绩会）；同期新一代 **Andromeda** 在算力不变下将检索模型复杂度再提约 **10×**（检索阶段评分吞吐达每秒十亿级候选），Facebook 转化约 **+1.37%**、Instagram Reels 约 **+0.24%**（Meta Business 2026 年 10 月披露）。测量侧应对 **iOS ATT** 与聚合事件测量（AEM），推动 **转化建模** 与 **隐私增强技术**。
 
 ### 阶段小结
 
@@ -524,7 +524,7 @@ def build_short() -> str:
 
 **Google**（2000）以 AdWords+AdSense 建立搜索与联盟拍卖，Ad Rank 融合出价与质量分（预期 CTR、相关性），后扩展 DoubleClick、YouTube、Performance Max 与 **AI Max**（2026 走出 beta；ACA/broad match 2026 年 9 月自动升级，DSA 2027 年 2 月自动迁移；迁移期需否定词与学习期，broad 不再享 exact 同构优先）；算法 LR→DNN，智能出价 Target CPA/ROAS，Privacy Sandbox 多数 API 退役后重第一方与建模测量。
 
-**Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；**Andromeda** 检索与 **GEM/GenRecs** 大模型统一排序（2026 代 GEM 披露转化最高约 +18.9%、CTR 约 +12%）；Q3 GenRecs 生成式检索进 Feed；2026Q2 Facebook 点击/转化显著改善；ATT 后重转化建模。
+**Meta**（2007 Feed 广告）靠社交图谱与移动原生 Feed 翻盘；**Andromeda** 检索与 **GEM/GenRecs** 大模型统一排序（2026 代 GEM 披露转化最高约 +18.9%、CTR 约 +12%）；Q3 GenRecs 进 Feed、GEM 扩面（站外转化约 +1.7%、应用约 +9.6%）；2026Q2 Facebook 点击/转化显著改善；ATT 后重转化建模。
 
 **Microsoft** 以 Bing 搜索广告+**LinkedIn B2B** 职业定向为主，Copilot/Azure AI 辅助创意与自动化。
 
