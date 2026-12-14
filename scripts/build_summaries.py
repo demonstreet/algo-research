@@ -159,13 +159,13 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 ### 算法演进
 
-广点通从广告主手工规则走向 **机器智能出价**（对比百度谷歌）。2013 搜广并入后 **Peacock** 大规模主题模型（亿级矩阵分解）支撑商业兴趣与 URL 定向；2017 **PBODL** 在线贝叶斯深度 CTR。朋友圈 **多目标 NN+回归** 估质量因子； **oCPA/oCPM** 与智能投放 3.0。2024 公开 **多嵌入范式** 缓解维度坍塌、**AME/STEM** 解兴趣纠缠，朋友圈 pCTR/pCVR GMV 显著提升；**GraphSage** 社交嵌入入 CTR。**长行为序列**：分层硬搜索、DARE、DSI-TIN、目标解耦 SASRec，视频号 GMV +4.22%。 **混元大模型**：妙思创意、小店智投、小游戏智投；**展示广告生成式召回**落地（业界首例大规模展示场景）：基于行为与反馈的 Prompt、营销对象结构化文本、**语义 ID 四层码表**、受限 Beam Search 与 DPO 对齐商业价值；微信视频号披露 GMV normal +0.69%、曝光转化 +0.52%。2025—2026 **LEADRE**（VLDB 工业轨）作为 LLM 展示检索补充支路，覆盖视频号与朋友圈，DPO 对齐、低时延混合 serving，A/B 披露 GMV 约 +1.57%/+1.17%。**GPR**（KDD 2026）在微信视频号全量「单模型」生成式推荐，RQ-KMeans+ 语义 ID 与 HHD 双解码替代召回+粗排队列；五轮线上 A/B 累计 GMV 相对级联基线约 **+4.73%**（KDD 2026 披露；首轮约 +2.11%，后续 HEPO/MTP 等叠进），CTCVR 同步抬升，日活用户规模达数亿级（公开部署披露日活超 **5 亿**）；**UniVA** 将商业价值对齐贯穿 SID 构建、解码与在线 Beam，视频号 A/B 披露 GMV 约 +1.5%。AMS 举办 **TAAC** 算法赛并开源 TencentGR 基准；公开分阶段用生成式方案替换召回/粗排，搜索侧 **RARE** 等意图生成式召回并列推进。微信独立投放与数据防火墙曾限制跨端标签，AMS 持续打通。
+广点通从广告主手工规则走向 **机器智能出价**（对比百度谷歌）。2013 搜广并入后 **Peacock** 大规模主题模型（亿级矩阵分解）支撑商业兴趣与 URL 定向；2017 **PBODL** 在线贝叶斯深度 CTR。朋友圈 **多目标 NN+回归** 估质量因子； **oCPA/oCPM** 与智能投放 3.0。2024 公开 **多嵌入范式** 缓解维度坍塌、**AME/STEM** 解兴趣纠缠，朋友圈 pCTR/pCVR GMV 显著提升；**GraphSage** 社交嵌入入 CTR。**长行为序列**：分层硬搜索、DARE、DSI-TIN、目标解耦 SASRec，视频号 GMV +4.22%。 **混元大模型**：妙思创意、小店智投、小游戏智投；**展示广告生成式召回**落地（业界首例大规模展示场景）：基于行为与反馈的 Prompt、营销对象结构化文本、**语义 ID 四层码表**、受限 Beam Search 与 DPO 对齐商业价值；微信视频号披露 GMV normal +0.69%、曝光转化 +0.52%。2025—2026 **LEADRE**（VLDB 工业轨）作为 LLM 展示检索补充支路，覆盖视频号与朋友圈，DPO 对齐、低时延混合 serving，A/B 披露 GMV 约 +1.57%/+1.17%。**GPR**（KDD 2026）在微信视频号全量「单模型」生成式推荐，RQ-KMeans+ 语义 ID 与 HHD 双解码替代召回+粗排队列；五轮线上 A/B 累计 GMV 相对级联基线约 **+4.73%**（KDD 2026 披露；首轮约 +2.11%，后续 HEPO/MTP 等叠进），CTCVR 同步抬升，日活用户规模达数亿级（公开部署披露日活超 **5 亿**）；**UniVA** 将商业价值对齐贯穿 SID 构建、解码与在线 Beam，视频号 A/B 披露 GMV 约 +1.5%。AMS 举办 **TAAC** 算法赛并开源 TencentGR 基准；公开分阶段用生成式方案替换召回/粗排，搜索侧 **RARE** 等意图生成式召回并列推进。2026 年 **Moira**（arXiv:2612.00834）针对万级广告位异构流量做 **场景与价值感知扩参**：**MoMixer** 以场景门控、稀疏 token 混合与前缀增强场景信号；按广告位近 30 日 **收入/请求** 价值分层，Top 20% 高价值请求走约 **100M** full 分支、其余走约 **35M** lite 分支，全量参数量约为基线 **16.7×** 而在线推理资源仅增约 **11.7%**；12 天 A/B 整体 GMV 约 **+1.96%** 并已全量。微信独立投放与数据防火墙曾限制跨端标签，AMS 持续打通。
 
 ### 阶段小结
 
 社交广告旗舰是 **朋友圈 + 视频号**；算法重心 **多任务预估、长序列、大模型创意**，并长期 **克制 ad load** 保体验。
 """,
-"""广点通2011效果广告；赤兔/孔雀语义后并入。2015 **朋友圈** 以社交扩散、广告选人、多目标质量预估创新；2018 **AMS** 一统广告；2024 **广告3.0** 新 ID 聚敛数据（在投广告约 770 万→70 万）。算法从手工规则到 **oCPA、智能投放3.0**；SIGKDD 2024 **多嵌入、AME/STEM** 提升 pCTR/pCVR；**长序列 TIN** 拉升视频号 GMV；**混元** 展示生成式召回 + **LEADRE/GPR/UniVA** 生成式检索/推荐全量；**TAAC** 与 RARE 等搜索生成式召回。视频号/小程序补库存；跨端标签与体验克制（低 ad load）是长期命题。阶段：广点通→朋友圈旗舰→AMS 全域→生成式替换召回粗排。
+"""广点通2011效果广告；赤兔/孔雀语义后并入。2015 **朋友圈** 以社交扩散、广告选人、多目标质量预估创新；2018 **AMS** 一统广告；2024 **广告3.0** 新 ID 聚敛数据（在投广告约 770 万→70 万）。算法从手工规则到 **oCPA、智能投放3.0**；SIGKDD 2024 **多嵌入、AME/STEM** 提升 pCTR/pCVR；**长序列 TIN** 拉升视频号 GMV；**混元** 展示生成式召回 + **LEADRE/GPR/UniVA** 生成式检索/推荐全量；2026 **Moira** 按广告位价值分层扩参（GMV 约 +1.96%）；**TAAC** 与 RARE 等搜索生成式召回。视频号/小程序补库存；跨端标签与体验克制（低 ad load）是长期命题。阶段：广点通→朋友圈旗舰→AMS 全域→生成式替换召回粗排。
 """
 ),
 (
@@ -534,7 +534,7 @@ def build_short() -> str:
 
 **百度凤巢**（2009）CTR 预估标志中国工业界大规模 ML 广告元年；PaddleBox GPU、MOBIUS 召回、oCPC；2025 **GRAB/CamA** 信息流生成式排序（CTR +3.49%）与生成式搜索定向、文心 AI 原生营销。
 
-**腾讯** 广点通→**AMS**→**广告3.0** 新 ID；混元展示生成式召回、**LEADRE/GPR/UniVA** 全量；长序列与体验克制 ad load。
+**腾讯** 广点通→**AMS**→**广告3.0** 新 ID；混元展示生成式召回、**LEADRE/GPR/UniVA** 全量；**Moira** 价值分层扩参精排；长序列与体验克制 ad load。
 
 **阿里妈妈** 直通车/钻展/淘客→无线推荐→**DIN/MLR**；OCPM、BCB/MCB、**AIGB-R1/Pearl** 生成式出价；**NEZHA/GFlowGR/VALUE** 生成式召回与改写（消耗约 +8%）。
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11 三类 legacy 升级对照与脚本清点建议）、Meta Q3 2026 GEM/GenRecs/Andromeda、腾讯 LEADRE（VLDB）、GPR（KDD）与 UniVA、阿里 GFlowGR/NEZHA/VALUE（智源社区 2025-12-11 综述）、百度 GRAB（信息流）、字节 GEAR、快手 GAVE/OneBid（arXiv）、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11 三类 legacy 升级对照与脚本清点建议）、Meta Q3 2026 GEM/GenRecs/Andromeda、腾讯 LEADRE（VLDB）、GPR（KDD）、UniVA 与 **Moira**（arXiv:2612.00834 价值分层扩参 GMV +1.96%）、阿里 GFlowGR/NEZHA/VALUE（智源社区 2025-12-11 综述）、百度 GRAB（信息流）、字节智擎/GEAR、快手 GAVE/OneBid（arXiv）、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
 """
 
 
@@ -627,13 +627,29 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
             text = text[:last].rstrip() + "\n"
             if char_count_plain(text + footer) < lo:
                 break
+        while char_count_plain(text + footer) > hi:
+            last = text.rfind("\n\n")
+            if last <= 0:
+                break
+            text = text[:last].rstrip() + "\n"
         combined = text + footer
         if char_count_plain(combined) > hi:
             body_n = char_count_plain(text)
             if body_n > 0:
                 keep = max(int(len(text) * (hi - char_count_plain(footer)) / body_n), 1)
                 text = text[:keep].rstrip() + "\n"
-        text = text.rstrip() + note + footer
+        while char_count_plain(text + footer) > hi:
+            last = text.rfind("\n\n")
+            if last <= 0:
+                break
+            text = text[:last].rstrip() + "\n"
+        candidate = text.rstrip() + note + footer
+        if char_count_plain(candidate) <= hi:
+            text = candidate
+        else:
+            text = text.rstrip() + footer
+            while char_count_plain(text) > hi and "\n\n（延伸阅读" in text:
+                text = text.split("\n\n（延伸阅读")[0].rstrip() + footer
         n = char_count_plain(text)
         print(f"{label} after trim: {n}")
     if n < lo:
