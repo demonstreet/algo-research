@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 2026-08 自动迁移目标澄清与 2026-12 运营建议）、Meta Q3 2026 GEM/GenRecs/Andromeda、腾讯 LEADRE（VLDB）、GPR（KDD）与 UniVA、阿里 GFlowGR/NEZHA/VALUE、百度 GRAB（信息流）、字节 GEAR、快手 GAVE/OneBid（arXiv）、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11 三类 legacy 升级对照与脚本清点建议）、Meta Q3 2026 GEM/GenRecs/Andromeda、腾讯 LEADRE（VLDB）、GPR（KDD）与 UniVA、阿里 GFlowGR/NEZHA/VALUE（智源社区 2025-12-11 综述）、百度 GRAB（信息流）、字节 GEAR、快手 GAVE/OneBid（arXiv）、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
 """
 
 
