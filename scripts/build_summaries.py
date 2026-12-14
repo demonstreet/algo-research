@@ -65,7 +65,7 @@ COMPANIES: list[tuple[str, str, str]] = [
 "一、Google（1998—）",
 """### 业务脉络
 
-Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 于 **2026 年 9 月 1 日至 9 月 30 日** 分阶段自动升级至 AI Max（新版 API 在 9 月 1 日后移除旧实体）；**2026 年 8 月 3 日起** UI、Ads Editor 与 API 已禁止新建旧版 CB/ACA。**DSA** 自动迁移延至 **2027 年 2 月 1—28 日**（Google Developers Blog 2026 年 6 月 11 日更新；受影响账户将于 **2027 年 1 月 15 日** 收到正式迁移提醒，2026 年 12 月 Search Engine Land 等迁移期稿建议：先配 URL 排除与否定词、DSA 三类 AI Max 子功能全开变化更大，评估前至少留 **两周** 学习期）；**2026 年 6 月 15 日起**恢复新建 DSA 以支持对照实验，**2027 年 1 月**起停止新建，翌月对存量 DSA 一键升级至 AI Max。PMax 渠道级报表、否定词与素材级指标增强可控性。2026 年 11 月 12 日前后 **Google Ads Editor 2.14** 起，**新建** Search 广告系列默认开启 AI Max、自动文字素材与 Final URL 扩展（与 9 月存量迁移相区分，仅作用于尚未创建的新计划，广告主需主动 opt-out）。2026 年 12 月行业监测提示：ACA/broad match 自动迁移至 AI Max 后，广告主宜优先配置否定词与 URL 排除规则，并预留至少约两周学习期再评估效果，避免早期波动误判；相较旧版 campaign-level broad match，AI Max 下 broad 关键词在「查询与关键词完全一致」时不再自动享有 exact match 优先权，需按需复制 exact 关键词或接受标准优先级规则（Smarter Ecommerce 对约 3.83 亿曝光的复盘显示，部分电商账户中 exact 归因曝光超四分之一来自 AI Max 搜索词匹配扩展）。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
+Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 于 **2026 年 9 月 1 日至 9 月 30 日** 分阶段自动升级至 AI Max（新版 API 在 9 月 1 日后移除旧实体）；**2026 年 8 月 3 日起** UI、Ads Editor 与 API 已禁止新建旧版 CB/ACA。**DSA** 自动迁移延至 **2027 年 2 月 1—28 日**（Google Developers Blog 2026 年 6 月 11 日更新；2026 年 8 月 Ads API 公告进一步明确：存量 DSA 自动升级目标为 **标准搜索广告组并启用 AI Max**，而非 Performance Max；受影响账户将于 **2027 年 1 月 15 日** 收到正式迁移提醒，2026 年 12 月 Search Engine Land 等迁移期稿建议：先配 URL 排除与否定词、DSA 三类 AI Max 子功能全开变化更大，评估前至少留 **两周** 学习期）；**2026 年 6 月 15 日起**恢复新建 DSA 以支持对照实验，**2027 年 1 月**起停止新建，翌月对存量 DSA 一键升级至 AI Max。PMax 渠道级报表、否定词与素材级指标增强可控性。2026 年 11 月 12 日前后 **Google Ads Editor 2.14** 起，**新建** Search 广告系列默认开启 AI Max、自动文字素材与 Final URL 扩展（与 9 月存量迁移相区分，仅作用于尚未创建的新计划，广告主需主动 opt-out）。2026 年 12 月行业监测提示：ACA/broad match 自动迁移至 AI Max 后，广告主宜优先配置否定词与 URL 排除规则，并预留至少约两周学习期再评估效果，避免早期波动误判；相较旧版 campaign-level broad match，AI Max 下 broad 关键词在「查询与关键词完全一致」时不再自动享有 exact match 优先权，需按需复制 exact 关键词或接受标准优先级规则（Smarter Ecommerce 对约 3.83 亿曝光的复盘显示，部分电商账户中 exact 归因曝光超四分之一来自 AI Max 搜索词匹配扩展）。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
 
 ### 算法演进
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 2026-12 迁移期运营建议）、Meta GEM/Andromeda/GenRecs、腾讯 LEADRE（VLDB）、GPR（KDD）与 UniVA、阿里 GFlowGR/NEZHA/VALUE、百度 GRAB（信息流）、字节 GEAR、快手 GAVE/OneBid、B站三连自动投放、三六零 2025 年报广告收入等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 2026-08 自动迁移目标澄清与 2026-12 运营建议）、Meta Q3 2026 GEM/GenRecs/Andromeda、腾讯 LEADRE（VLDB）、GPR（KDD）与 UniVA、阿里 GFlowGR/NEZHA/VALUE、百度 GRAB（信息流）、字节 GEAR、快手 GAVE/OneBid（arXiv）、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
 """
 
 
@@ -589,10 +589,20 @@ def short_reading_note(today: str) -> str:
     return f"\n\n（信息截至 {now} UTC 定时任务联网复核。）\n"
 
 
+FOOTER_FULL_MARKER = "\n## 二十二、跨平台"
+FOOTER_MED_MARKER = "\n## 跨平台共性趋势"
+
+
 def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
     n = char_count_plain(text)
     print(f"{label}: {n} chars (target {lo}-{hi})")
     if n > hi:
+        footer = ""
+        for marker in (FOOTER_FULL_MARKER, FOOTER_MED_MARKER):
+            if marker in text:
+                idx = text.index(marker)
+                text, footer = text[:idx], text[idx:]
+                break
         # Shrink repeated boilerplate before dropping sections
         shrink = (
             "### 产品与计费形态\n\n",
@@ -600,26 +610,30 @@ def pad_or_trim(text: str, lo: int, hi: int, label: str) -> str:
             "推荐与广告排序常同源，训练标签随业务从 **CTR 延伸至 CVR、ROI、LTV**。隐私合规后，归因与人群扩展更依赖 **第一方数据与闭环交易**。",
         )
         for phrase in shrink:
-            if char_count_plain(text) <= hi:
+            if char_count_plain(text + footer) <= hi:
                 break
             text = text.replace(phrase, "", 1)
         note = "\n\n（篇幅控制：部分工程说明已压缩。）"
         marker = "\n### 产品与计费\n"
-        while char_count_plain(text) > hi and marker in text:
+        while char_count_plain(text + footer) > hi and marker in text:
             last = text.rfind(marker)
             if last <= 0:
                 break
             text = text[:last].rstrip() + "\n"
-        while char_count_plain(text) > hi:
+        while char_count_plain(text + footer) > hi:
             last = text.rfind("\n### 技术与组织备注\n")
             if last <= 0:
                 break
             text = text[:last].rstrip() + "\n"
-            if char_count_plain(text) < lo:
+            if char_count_plain(text + footer) < lo:
                 break
-        if char_count_plain(text) > hi:
-            text = text[: int(len(text) * hi / n)]
-        text = text.rstrip() + note
+        combined = text + footer
+        if char_count_plain(combined) > hi:
+            body_n = char_count_plain(text)
+            if body_n > 0:
+                keep = max(int(len(text) * (hi - char_count_plain(footer)) / body_n), 1)
+                text = text[:keep].rstrip() + "\n"
+        text = text.rstrip() + note + footer
         n = char_count_plain(text)
         print(f"{label} after trim: {n}")
     if n < lo:
