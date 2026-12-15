@@ -1,4 +1,6 @@
-2026-12-15 17:35 UTC 联网复核：
-- 广点通 2011 上线、2013 搜广并入、孔雀 Peacock 语义与受众定向（RTBChina/腾云）。
-- 王益赤兔路线并入广点通提升变现（雷峰网广告引擎简史）；oCPA/转化预估智能出价（InfoQ 2019）。
-- 完整脉络见 build_summaries.py 与当日 output 三篇幅文件。
+2026-12-15 18:32 UTC 联网复核：
+- 广点通 2011 上线、2013 搜广并入、孔雀 Peacock 语义与受众定向（RTBChina/腾云/腾讯云开发者社区）。
+- GPR（arXiv:2511.10138）视频号五轮 A/B 累计 GMV 约 +4.73%；LFM4Ads 2024Q4 起十数次全量，整体 GMV 约 +2.45%（RecArch 综述）。
+- Moira（arXiv:2612.00834）价值分层路由，12 天 A/B 整体 GMV 约 +1.96%，已全量。
+- UniVA（arXiv:2605.05803）生成式推荐价值对齐，视频号 GMV 约 +1.5%。
+- 完整脉络见 scripts/build_summaries.py 与当日 output 三篇幅文件。
