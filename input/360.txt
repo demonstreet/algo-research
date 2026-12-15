@@ -1,4 +1,1 @@
-2026-12-15 20:33 UTC 联网复核：
-- 2012 点睛实效、2014 MediaV/聚效 DSP；搜索语义召回 DSSM→BERT，展示 oCPC/ESMM。
-- 2025 年报：互联网广告及服务 43.94 亿元（+5.47%），占营收约 50.5%；智脑/纳米 AI 重构 PC 广告链路（cninfo 1225257356）。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 21:02 UTC 联网复核：Google AI Max/DSA(SEL 2026-12-11)、腾讯GPR/Moira、快手OneBid/GAVE、阿里AI万相/AIGB3.0、B站Q1 CTCVR+25%自动化85%、360年报广告43.94亿(+5.47%)。综述见 output。
