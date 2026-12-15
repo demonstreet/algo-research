@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- 2014 GBDT+LR 点击预估经典论文；2023 Meta Lattice 统一多目标排序；2024 序列学习/EBF 事件流替代手工特征；拍卖=出价×预估行动率+广告质量。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 20:33 UTC 联网复核：2007 Facebook Ads；2024 Andromeda/序列学习；2025 GEM/Lattice；GenRecs Tokenization。advertising.museum/engineering.fb.com。综述见 output。

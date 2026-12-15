@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- 直通车竞价→万相台全域智投；自动出价 PID→Online LP→RL→AIGB 生成式出价；召回 MatchServer/Trigger/Searcher；拍卖 GSP→Deep GSP/Neural Auction。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 20:33 UTC 联网复核：AI万相(LMA3+四Agent)2026-03发布；AIGB3.0竞争狙击(拿量+8pp等)；NEZHA/GFlowGR/VALUE搜索生成式召回全量消耗约+8%(智源2025-12)。综述见 output。

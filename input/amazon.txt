@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- Sponsored Products CPC；DSP 信号驱动智能竞价+预测花费/触达；Performance+ AI 实时竞价评分（ROAS/CPA）。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 20:33 UTC 联网复核：要点见 scripts/build_summaries.py 与当日 output 三篇幅文件。

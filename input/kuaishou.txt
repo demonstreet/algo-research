@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- GAVE（NeurIPS/KDD 2025）Costcap 转化 +3.6%、CPA 达标 +1.9%；平台广告收入 2025 年披露 +3% 级；OneBid 统一 oCPX（ADVV +2.2%，ROAS +13.1%）。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 20:33 UTC 联网复核：GAVE/CBD生成式出价2025平台广告收入+3%+；2025Q4生成式推荐+出价营销收入约+5%(IR材料)；OneBid(arXiv:2609)oCPX整体ADVV+2.2%、ROAS最高+13.1%。综述见 output。

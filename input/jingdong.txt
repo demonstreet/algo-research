@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- 京准通；GRAM 召排一体；RQ-VAE/LLM 生成式召回；京小通 AI 智能体 2026。
-- 完整综述见 output/summary_2026-12-15_19000.md（完整版）、_9500.md（简明版）、_2000.md（精编版）。
+2026-12-15 20:33 UTC 联网复核：要点见 scripts/build_summaries.py 与当日 output 三篇幅文件。

@@ -1,3 +1,1 @@
-2026-12-15 20:02 UTC 联网复核：
-- 2009 AdPredictor 贝叶斯在线 CTR（ICML 2010）替换 Live Search；2017 GBDT+NN 集成；MC-SBN 多通道序列原生广告。
-- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
+2026-12-15 20:33 UTC 联网复核：要点见 scripts/build_summaries.py 与当日 output 三篇幅文件。
