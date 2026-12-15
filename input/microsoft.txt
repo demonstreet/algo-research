@@ -1,3 +1,3 @@
-2026-12-15 16:31 UTC 定时任务联网检索摘要：
-- Bing/Microsoft Advertising；AdPredictor 贝叶斯在线 CTR；LinkedIn B2B；Copilot/Azure AI 创意。
-- 完整综述见 output/summary_2026-12-15_19000.md（完整版）、_9500.md（简明版）、_2000.md（精编版）。
+2026-12-15 17:05 UTC 定时任务联网复核：
+- 2009 AdPredictor 贝叶斯在线 CTR（ICML 2010）替换 Live Search；2017 GBDT+NN 集成；MC-SBN 多通道序列原生广告。
+- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。

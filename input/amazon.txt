@@ -1,3 +1,3 @@
-2026-12-15 16:31 UTC 定时任务联网检索摘要：
-- Sponsored Products→Amazon Advertising/DSP；2019 ML相关性排序全量；零售第一方信号 RMN；Goal-based bidding 与 2023 ML+LLM 升级。
-- 完整综述见 output/summary_2026-12-15_19000.md（完整版）、_9500.md（简明版）、_2000.md（精编版）。
+2026-12-15 17:05 UTC 定时任务联网复核：
+- Sponsored Products CPC；DSP 信号驱动智能竞价+预测花费/触达；Performance+ AI 实时竞价评分（ROAS/CPA）。
+- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。

@@ -1,3 +1,3 @@
-2026-12-15 16:31 UTC 定时任务联网检索摘要：
-- AdWords 2000/AdSense 2003；Ad Rank 质量分；AI Max 2026；DSA 自动迁移 2027-02（Search Engine Land 2026-12-11 复核）。
-- 完整综述见 output/summary_2026-12-15_19000.md（完整版）、_9500.md（简明版）、_2000.md（精编版）。
+2026-12-15 17:05 UTC 定时任务联网复核：
+- AdWords 2000；2005 Quality Score；2016 Smart Bidding 拍卖级 ML 出价；2018 Responsive Search Ads；2021 Performance Max；隐私 Sandbox 多数 API 2025 退役。
+- 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
