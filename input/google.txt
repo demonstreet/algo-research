@@ -1,4 +1,4 @@
-2026-12-15 19:01 UTC 定时任务联网复核：
+2026-12-15 20:02 UTC 联网复核：
 - AdWords 2000；GSP 拍卖与质量分排序（Jansen 综述；2005 Quality Score 基于 pCTR/相关性；2008 逐查询 Quality Score）。
 - 2008 DoubleClick 收购；2016 Smart Bidding；2021 Performance Max；2025–2026 AI Max/DSA 迁移（Google Developers 2026-06/08；DSA 自动迁移 2027-02-01—28；SEL 2026-12-11）。
 - 综述见 output/summary_2026-12-15_19000.md、_9500.md、_2000.md。
