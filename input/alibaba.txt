@@ -1,1 +1,1 @@
-2026-12-15 22:34 UTC 联网复核：2026-03 AI万相(LMA3+四Agent)；AIGB3.0 竞争狙击拿量+8pp/毛利+6pp/GMV +5pp。综述见 output。
+2026-12-15 23:34 UTC 联网复核：见 output/summary_2026-12-15*.md；主要信源 Google Developers/SEL、Meta Engineering、arXiv Moira/GRAB/OneBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报。

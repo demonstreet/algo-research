@@ -1,1 +1,1 @@
-2026-12-15 22:34 UTC 联网复核：Meta Business 2026-10 披露 GEM 转化最高约+18.9%/CTR +12%、Andromeda 二代 10× 复杂度 Facebook 转化 +1.37%。综述见 output。
+2026-12-15 23:34 UTC 联网复核：见 output/summary_2026-12-15*.md；主要信源 Google Developers/SEL、Meta Engineering、arXiv Moira/GRAB/OneBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报。

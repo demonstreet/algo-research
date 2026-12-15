@@ -1,1 +1,1 @@
-2026-12-15 22:34 UTC 联网复核：IR 2026Q1 演示材料披露端到端生成式推荐+智能出价大模型带来国内线上营销收入约+3%～4%（Q1 营销收入196亿/+9.3%）；OneBid oCPX ADVV +2.2%。综述见 output。
+2026-12-15 23:34 UTC 联网复核：见 output/summary_2026-12-15*.md；主要信源 Google Developers/SEL、Meta Engineering、arXiv Moira/GRAB/OneBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报。
