@@ -257,7 +257,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 "十二、快手（2011—）",
 """### 业务脉络
 
-2016 末商业化启动，**磁力引擎/磁力金牛** 服务短视频与直播电商。 **低 ad load、社区信任** 定位；2025 年 9 月起披露 **GAVE/CBD** 生成式出价全年拉动平台广告收入超 **+3%**；2025 年 Q4 业绩披露端到端生成式推荐与出价大模型单季为国内线上营销服务收入贡献约 **+5%**，并继续扩展至直播、搜索与泛货架，AIGC 营销素材单季消耗达约 **40 亿元** 量级。2026 年 **OneBid** 统一 oCPX 出价基座（RTG+CTG 双控制、序列级 MoE、CROP 离线后训练）全面部署，披露 oCPX 整体 **ADVV +2.2%**、ROAS 场景最高约 **+13.1%**。
+2016 末商业化启动，**磁力引擎/磁力金牛** 服务短视频与直播电商。 **低 ad load、社区信任** 定位；2025 年 9 月起披露 **GAVE/CBD** 生成式出价全年拉动平台广告收入超 **+3%**；2025 年 Q4 业绩披露端到端生成式推荐与出价大模型单季为国内线上营销服务收入贡献约 **+5%**，并继续扩展至直播、搜索与泛货架，AIGC 营销素材单季消耗达约 **40 亿元** 量级。2026 年 Q1 演示材料披露同类模型继续带来国内线上营销收入约 **+3%～4%**（一季度线上营销服务收入 **196 亿元**、同比 **+9.3%**）。2026 年 **OneBid** 统一 oCPX 出价基座（RTG+CTG 双控制、序列级 MoE、CROP 离线后训练）全面部署，披露 oCPX 整体 **ADVV +2.2%**、ROAS 场景最高约 **+13.1%**。
 
 ### 算法演进
 
@@ -267,7 +267,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 差异化在 **体验分入竞价 + 生成式出价**；电商与内容 **GPM** 进入排序。
 """,
-"""磁力引擎排序 **eCPM+UEQ+GPM**；UEQ 保体验。出价 PID→RL→**GAVE/CBD/BidFlow** 生成式强化学习与流匹配（2025 平台广告收入 +3%+；2025Q4 生成式推荐+出价单季营销收入约 +5%）；2026 **OneBid** 统一 oCPX 基座（ADVV +2.2%）；**PlatformBid** 平台视角竞价基准。GPU 训练与 OCPM2.0；OneSearch 生成式搜索广告。阶段：late 商业化→UEQ 体验竞价→生成式出价与推荐大模型扩场景。
+"""磁力引擎排序 **eCPM+UEQ+GPM**；UEQ 保体验。出价 PID→RL→**GAVE/CBD/BidFlow** 生成式强化学习与流匹配（2025 平台广告收入 +3%+；2025Q4 生成式推荐+出价单季营销收入约 +5%；2026Q1 约 +3%～4%）；2026 **OneBid** 统一 oCPX 基座（ADVV +2.2%）；**PlatformBid** 平台视角竞价基准。GPU 训练与 OCPM2.0；OneSearch 生成式搜索广告。阶段：late 商业化→UEQ 体验竞价→生成式出价与推荐大模型扩场景。
 """
 ),
 (
@@ -552,7 +552,7 @@ def build_short() -> str:
 
 ## 内容与短视频
 
-**快手磁力** eCPM+UEQ+GPM；**GAVE/CBD/BidFlow** 生成式出价（2025 广告收入 +3%+；2025Q4 生成式推荐+出价约 +5%）；2026 **OneBid** oCPX 基座、**PlatformBid** 平台视角基准。
+**快手磁力** eCPM+UEQ+GPM；**GAVE/CBD/BidFlow** 生成式出价（2025 广告收入 +3%+；2025Q4 约 +5%、2026Q1 约 +3%～4%）；2026 **OneBid** oCPX 基座、**PlatformBid** 平台视角基准。
 
 **B站** 花火×起飞花飞联投+三连效果，2026 Q1 广告 25.9 亿（+30%）、CTCVR +25%、自动投放渗透率约 85%；MATES 人群，多模态/AIGC，大开环电商。
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11）、Meta 2026 Andromeda/GEM/GenRecs、腾讯 LEADRE/GPR/UniVA/**LFM4Ads** 与 **Moira**、阿里 **AI 万相**/**AIGB3.0** 与 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 **HA-PFD/TokenMixer-Large/GEAR**、快手 GAVE/OneBid/PlatformBid-BidFlow、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11）、Meta 2026 Andromeda/GEM/GenRecs、腾讯 LEADRE/GPR/UniVA/**LFM4Ads** 与 **Moira**、阿里 **AI 万相**/**AIGB3.0** 与 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 **HA-PFD/TokenMixer-Large/GEAR**、快手 GAVE/OneBid/PlatformBid-BidFlow 与 **2026Q1 营销收入 +3%～4%**、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
 """
 
 
