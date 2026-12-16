@@ -1,1 +1,1 @@
-2026-12-15 23:34 UTC 联网复核：见 output/summary_2026-12-15*.md；主要信源 Google Developers/SEL、Meta Engineering、arXiv Moira/GRAB/OneBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报。
+2026-12-16 00:00 UTC 联网复核：见 output/summary_2026-12-16*.md；信源含 Google Developers/SEL(2026-12-11)、Meta Engineering/Q3 IR、arXiv Moira/GRAB/OneBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报、TopMarketing 智擎版(2026-09-01)。

@@ -189,7 +189,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 "八、字节跳动（2012—）",
 """### 业务脉络
 
-2012 今日头条以 **推荐流** 获客；2016 起抖音、火山、西瓜构成矩阵。商业化 **从 0 搭建**，2019 统一品牌 **巨量引擎**；穿山甲输出算法变现。2020+ **千川** 服务抖音电商；**星图** 达人。**O-5A 云图** 度量种草。国际化 **TikTok Ads** 复制。商业产品强调 **原生经营**：广告与自然流量协同。
+2012 今日头条以 **推荐流** 获客；2016 起抖音、火山、西瓜构成矩阵。商业化 **从 0 搭建**，2019 统一品牌 **巨量引擎**；穿山甲输出算法变现。2020+ **千川** 服务抖音电商；**星图** 达人。**O-5A 云图** 度量种草。国际化 **TikTok Ads** 复制。商业产品强调 **原生经营**：广告与自然流量协同。2026 年 9 月 **巨量营销智擎版** 与底层 **UBMax Pro** 将「同投放诉求项目唯一」写进创建校验：相同产品类型、营销目标、产品与竞价策略集中单项目投放，减少多计划互搏与样本拆散；**重复素材流量策略** 使同标的下排序靠后的重复素材不再获量，倒逼素材而非计划层面的差异化。投手在原项目内用 **定向溢价、素材起量、关键词溢价、AIGC 动态创意** 做精细化，日常探索更多交给系统（TopMarketing 2026-09-01）。
 
 ### 算法演进
 
@@ -199,7 +199,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 **推荐即广告** 的极致案例；技术主线 **深度转化、实时序列、自动化、AIGC**。
 """,
-"""推荐流起家，商业化 2019 **巨量引擎**；穿山甲、千川、云图 O-5A。定向三阶段：无个性化→CTR+人群→**深度转化**。2023 **Transformer 分钟级反馈**；AIGC 创意；自动化 UBX/全域推广。2025—2026 **LONGER** 万序列 CVR、**HA-PFD** CVR 与 **TokenMixer-Large** 精排；**GEAR** 抖音生成式召回（ADSS/ADVV 约 +0.56%/+0.66%）；**OneTrans-GSR** 电商 Slate 混排；**Mamoda/CCR** 多模态审核与负反馈治理。原生经营强调广告与自然流量协同。阶段：固定位→深度 oCPM→实时大模型预测→长序列与生成式创意。
+"""推荐流起家，商业化 2019 **巨量引擎**；穿山甲、千川、云图 O-5A。定向三阶段：无个性化→CTR+人群→**深度转化**。2023 **Transformer 分钟级反馈**；AIGC 创意；自动化 UBX/全域推广。2026 **智擎版/UBMax Pro** 单诉求单项目、重复素材停分配。2025—2026 **LONGER** 万序列 CVR、**HA-PFD** CVR 与 **TokenMixer-Large** 精排；**GEAR** 抖音生成式召回（ADSS/ADVV 约 +0.56%/+0.66%）；**OneTrans-GSR** 电商 Slate 混排；**Mamoda/CCR** 多模态审核与负反馈治理。原生经营强调广告与自然流量协同。阶段：固定位→深度 oCPM→实时大模型预测→长序列与生成式创意。
 """
 ),
 (
@@ -538,7 +538,7 @@ def build_short() -> str:
 
 **阿里妈妈** 直通车/钻展/淘客→**DIN/MLR**；**AIGB-R1/Pearl/AIGB3.0**、**AI 万相**（LMA3+四 Agent）；**NEZHA/GFlowGR/VALUE** 生成式召回（消耗约 +8%）。
 
-**字节巨量引擎** 推荐即广告；深度转化定向；**HA-PFD** CVR、**TokenMixer-Large** 精排；**LONGER/GEAR/OneTrans** 长序列与生成式召回混排；**Mamoda** 治理大模型与 CCR 指标。
+**字节巨量引擎** 推荐即广告；**智擎版/UBMax Pro** 减基建互搏；**HA-PFD** CVR、**TokenMixer-Large** 精排；**LONGER/GEAR/OneTrans** 长序列与生成式召回混排；**Mamoda** 治理大模型与 CCR 指标。
 
 ## 电商与本地生活
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11）、Meta 2026 Andromeda/GEM/GenRecs、腾讯 LEADRE/GPR/UniVA/**LFM4Ads** 与 **Moira**、阿里 **AI 万相**/**AIGB3.0** 与 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 **HA-PFD/TokenMixer-Large/GEAR**、快手 GAVE/OneBid/PlatformBid-BidFlow 与 **2026Q1 营销收入 +3%～4%**、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11）、Meta 2026 Andromeda/GEM/GenRecs、腾讯 LEADRE/GPR/UniVA/**LFM4Ads** 与 **Moira**、阿里 **AI 万相**/**AIGB3.0** 与 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 **智擎版/UBMax Pro** 与 **HA-PFD/TokenMixer-Large/GEAR**、快手 GAVE/OneBid/PlatformBid-BidFlow 与 **2026Q1 营销收入 +3%～4%**、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
 """
 
 
