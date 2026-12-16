@@ -1,1 +1,1 @@
-2026-12-16 01:33 UTC 联网复核：见 output/summary_2026-12-16*.md；信源含 Google Developers/SEL(2026-12-11)、Meta Q3 IR/Engineering、arXiv Moira/GRAB/OneBid、快手 IR/OneBid、字节智擎版/TopMarketing(2026-09)、B站/阿里妈妈/三六零2025年报等。
+2026-12-16 02:01 UTC 联网复核：已生成本日三档综述；信源含 Google Developers/Search Engine Land(2026-12-11)、Meta Engineering(2026-10)、arXiv Moira(2612.00834)/GRAB(2602.01865)/OneBid(2609.21550)、快手 IR 演示材料与 GAVE 披露、字节智擎版等。
