@@ -1,1 +1,1 @@
-2026-12-16 00:33 UTC 联网复核：见 output/summary_2026-12-16*.md；信源含 Google Developers/SEL(2026-12-11)、Meta Business/Engineering(2026-10)、arXiv Moira/GRAB/OneBid/PlatformBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报(互联网广告43.94亿+5.47%)、TopMarketing 智擎版(2026-09-01)。
+2026-12-16 01:01 UTC 联网复核：见 output/summary_2026-12-16*.md；信源含 Google Developers/SEL(2026-12-11)、Meta Q3 2026 业绩会、Meta Business/Engineering(2026-10)、arXiv GPR/LEADRE/LFM4Ads/Moira/GRAB/OneBid/PlatformBid、快手/B站 IR、阿里妈妈产品指南、三六零2025年报(互联网广告43.94亿+5.47%)、TopMarketing 智擎版(2026-09-01)。
