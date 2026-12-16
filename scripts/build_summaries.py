@@ -65,7 +65,7 @@ COMPANIES: list[tuple[str, str, str]] = [
 "一、Google（1998—）",
 """### 业务脉络
 
-Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 于 **2026 年 9 月 1 日至 9 月 30 日** 分阶段自动升级至 AI Max（新版 API 在 9 月 1 日后移除旧实体）；**2026 年 8 月 3 日起** UI、Ads Editor 与 API 已禁止新建旧版 CB/ACA。**DSA** 自动迁移延至 **2027 年 2 月 1—28 日**（Google Developers Blog 2026 年 6 月 11 日更新；2026 年 8 月 Ads API 公告进一步明确：存量 DSA 自动升级目标为 **标准搜索广告组并启用 AI Max**，而非 Performance Max；受影响账户将于 **2027 年 1 月 15 日** 收到正式迁移提醒，2026 年 12 月 Search Engine Land 等迁移期稿建议：先配 URL 排除与否定词、DSA 三类 AI Max 子功能全开变化更大，评估前至少留 **两周** 学习期）；**2026 年 6 月 15 日起**恢复新建 DSA 以支持对照实验，**2027 年 1 月**起停止新建，翌月对存量 DSA 一键升级至 AI Max。PMax 渠道级报表、否定词与素材级指标增强可控性。2026 年 11 月 12 日前后 **Google Ads Editor 2.14** 起，**新建** Search 广告系列默认开启 AI Max、自动文字素材与 Final URL 扩展（与 9 月存量迁移相区分，仅作用于尚未创建的新计划，广告主需主动 opt-out）。2026 年 12 月行业监测提示：ACA/broad match 自动迁移至 AI Max 后，广告主宜优先配置否定词与 URL 排除规则，并预留至少约两周学习期再评估效果，避免早期波动误判；面向 **2027 年 2 月 DSA 自动迁移** 的筹备还包括清点仍写入旧版 DSA 广告组/目标的 **脚本与第三方集成**，迁移后相关 API 实体只读或失效可能导致自动化报错（Search Engine Land，2026-12-11）；相较旧版 campaign-level broad match，AI Max 下 broad 关键词在「查询与关键词完全一致」时不再自动享有 exact match 优先权，需按需复制 exact 关键词或接受标准优先级规则（Smarter Ecommerce 对约 3.83 亿曝光的复盘显示，部分电商账户中 exact 归因曝光超四分之一来自 AI Max 搜索词匹配扩展）。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
+Google 于2000年推出 **AdWords**，以关键词拍卖开启搜索商业化；2003年 **AdSense** 将同一套竞价扩展到联盟站长，形成「买流量 + 卖流量」双轮。2006年前后确立 **Ad Rank = 出价 × 质量分**，质量分以预期 CTR 与相关性为核心，使广告主无法仅靠高价霸榜。2007年收购 DoubleClick，补全展示程序化与广告服务（DFP）能力；YouTube 2006年被收购后，TrueView、贴片与效果广告逐步并入 Google Ads。Display Network、Shopping Ads、App Campaigns 与 Performance Max 把预算导向自动化组合投放。2025—2026年 **AI Max for Search** 作为搜索层实时优化（搜索词匹配、素材定制、Final URL 扩展）正式走出 beta；Google 披露全功能套件较单开搜索词匹配平均约 **+7% 转化/转化价值**（相近 CPA/ROAS）。迁移节奏上：**ACA 与广告系列级 broad match** 于 **2026 年 9 月 1 日至 9 月 30 日** 分阶段自动升级至 AI Max（新版 API 在 9 月 1 日后移除旧实体）；**2026 年 8 月 3 日起** UI、Ads Editor 与 API 已禁止新建旧版 CB/ACA。**DSA** 自动迁移延至 **2027 年 2 月 1—28 日**（Google Developers Blog 2026 年 6 月 11 日更新；2026 年 8 月 Ads API 公告进一步明确：存量 DSA 自动升级目标为 **标准搜索广告组并启用 AI Max**，而非 Performance Max；受影响账户将于 **2027 年 1 月 15 日** 收到正式迁移提醒，2026 年 12 月 Search Engine Land 等迁移期稿建议：先配 URL 排除与否定词、DSA 三类 AI Max 子功能全开变化更大，评估前至少留 **两周** 学习期）；**2026 年 6 月 15 日起**恢复新建 DSA 以支持对照实验，**2027 年 1 月**起停止新建，翌月对存量 DSA 一键升级至 AI Max。PMax 渠道级报表、否定词与素材级指标增强可控性。2026 年 11 月 12 日前后 **Google Ads Editor 2.14** 起，**新建** Search 广告系列默认开启 AI Max、自动文字素材与 Final URL 扩展（与 9 月存量迁移相区分，仅作用于尚未创建的新计划，广告主需主动 opt-out）。2026 年 12 月行业监测提示：ACA/broad match 自动迁移至 AI Max 后，广告主宜优先配置否定词与 URL 排除规则，并预留至少约两周学习期再评估效果，避免早期波动误判；面向 **2027 年 2 月 DSA 自动迁移** 的筹备还包括清点仍写入旧版 DSA 广告组/目标的 **脚本与第三方集成**，迁移后相关 API 实体只读或失效可能导致自动化报错（Search Engine Land，2026-12-11）；相较旧版 campaign-level broad match，AI Max 下 broad 关键词在「查询与关键词完全一致」时不再自动享有 exact match 优先权，需按需复制 exact 关键词或接受标准优先级规则（Smarter Ecommerce 对约 3.83 亿曝光的复盘显示，部分电商账户中 exact 归因曝光超四分之一来自 AI Max 搜索词匹配扩展）。**2026 年 12 月 15 日** Google Ads 产品侧补充 **AI Max 工作流**（新建 Search 默认开 AI Max 的账户需关注 Final URL suffix 与追踪模板指引、报表链路与落地页预览等），与 DSA 延至 2027 年 2 月的迁移节奏并行。隐私侧：2025年10月起 Google 宣告退役多数 Privacy Sandbox API（Topics、Protected Audience 等），Chrome 继续提供用户对第三方 Cookie 的选择，转化测量转向第一方、建模与 W3C 可互操作归因讨论并存。
 
 ### 算法演进
 
@@ -257,7 +257,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 "十二、快手（2011—）",
 """### 业务脉络
 
-2016 末商业化启动，**磁力引擎/磁力金牛** 服务短视频与直播电商。 **低 ad load、社区信任** 定位；2025 年 9 月起披露 **GAVE/CBD** 生成式出价全年拉动平台广告收入超 **+3%**；2025 年 Q4 业绩披露端到端生成式推荐与出价大模型单季为国内线上营销服务收入贡献约 **+5%**，并继续扩展至直播、搜索与泛货架，AIGC 营销素材单季消耗达约 **40 亿元** 量级。2026 年 Q1 演示材料披露同类模型继续带来国内线上营销收入约 **+3%～4%**（一季度线上营销服务收入 **196 亿元**、同比 **+9.3%**）。2026 年 **OneBid** 统一 oCPX 出价基座（RTG+CTG 双控制、序列级 MoE、CROP 离线后训练）全面部署，披露 oCPX 整体 **ADVV +2.2%**、ROAS 场景最高约 **+13.1%**。
+2016 末商业化启动，**磁力引擎/磁力金牛** 服务短视频与直播电商。 **低 ad load、社区信任** 定位；2025 年 9 月起披露 **GAVE/CBD** 生成式出价全年拉动平台广告收入超 **+3%**；2025 年 Q4 业绩披露端到端生成式推荐与出价大模型单季为国内线上营销服务收入贡献约 **+5%**，并继续扩展至直播、搜索与泛货架，AIGC 营销素材单季消耗达约 **40 亿元** 量级。2026 年 Q1 演示材料披露同类模型继续带来国内线上营销收入约 **+3%～4%**（一季度线上营销服务收入 **196 亿元**、同比 **+9.3%**）。**2026 年 Q3**（业绩会 11 月 19 日）线上营销服务收入 **179 亿元**、同比 **-11.1%**（电商营销消耗承压、消费环境与同业竞争；非电商侧 AI 短剧等内容消费行业消耗同比 **+100%** 以上对冲）；产品侧 **净成交 ROI** 渗透率由 Q2 **28%** 升至 Q3 **34.7%**，**UAX** 从单点策略升级为 **多 Agent 协同** 诊断账户并联动投放能力，AIGC 素材引入用户兴趣信号补覆盖。2026 年 **OneBid** 统一 oCPX 出价基座（RTG+CTG 双控制、序列级 MoE、CROP 离线后训练）全面部署，披露 oCPX 整体 **ADVV +2.2%**、ROAS 场景最高约 **+13.1%**。
 
 ### 算法演进
 
@@ -267,7 +267,7 @@ Feed 原生 + 移动转型是商业分水岭；当前赌注是 **单一超大排
 
 差异化在 **体验分入竞价 + 生成式出价**；电商与内容 **GPM** 进入排序。
 """,
-"""磁力引擎排序 **eCPM+UEQ+GPM**；UEQ 保体验。出价 PID→RL→**GAVE/CBD/BidFlow** 生成式强化学习与流匹配（2025 平台广告收入 +3%+；2025Q4 生成式推荐+出价单季营销收入约 +5%；2026Q1 约 +3%～4%）；2026 **OneBid** 统一 oCPX 基座（ADVV +2.2%）；**PlatformBid** 平台视角竞价基准。GPU 训练与 OCPM2.0；OneSearch 生成式搜索广告。阶段：late 商业化→UEQ 体验竞价→生成式出价与推荐大模型扩场景。
+"""磁力引擎排序 **eCPM+UEQ+GPM**；UEQ 保体验。出价 PID→RL→**GAVE/CBD/BidFlow** 生成式强化学习与流匹配（2025 平台广告收入 +3%+；2025Q4 生成式推荐+出价单季营销收入约 +5%；2026Q1 约 +3%～4%）；2026Q3 营销收入 179 亿（-11.1%），算法持续赋能但电商消耗承压，短剧等非电商消耗高增。2026 **OneBid** 统一 oCPX 基座（ADVV +2.2%）；**UAX 多 Agent** 自动诊断。GPU 训练与 OCPM2.0；OneSearch 生成式搜索广告。阶段：late 商业化→UEQ 体验竞价→生成式出价与 Agent 化投放。
 """
 ),
 (
@@ -552,7 +552,7 @@ def build_short() -> str:
 
 ## 内容与短视频
 
-**快手磁力** eCPM+UEQ+GPM；**GAVE/CBD/BidFlow** 生成式出价（2025 广告收入 +3%+；2025Q4 约 +5%、2026Q1 约 +3%～4%）；2026 **OneBid** oCPX 基座、**PlatformBid** 平台视角基准。
+**快手磁力** eCPM+UEQ+GPM；**GAVE/CBD/BidFlow** 生成式出价（2025Q4 约 +5%、2026Q1 约 +3%～4%）；2026Q3 营销收入 **179 亿（-11.1%）**，短剧等行业消耗 **+100%**；**OneBid/UAX 多 Agent**。
 
 **B站** 花火×起飞花飞联投+三连效果，2026 Q3 广告 30.87 亿（+20%）、CTCVR +20%、自动投放渗透率约 85%；MATES 人群，多模态/AIGC，大开环电商。
 
@@ -578,7 +578,7 @@ def build_short() -> str:
 
 ## 阅读说明
 
-精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移时间线（含 Search Engine Land 2026-12-11）、Meta 2026 Andromeda/GEM/GenRecs、腾讯 LEADRE/GPR/UniVA/**LFM4Ads** 与 **Moira**、阿里 **AI 万相**/**AIGB3.0** 与 GFlowGR/NEZHA/VALUE、百度 GRAB、字节 **智擎版/UBMax Pro** 与 **HA-PFD/TokenMixer-Large/GEAR**、快手 GAVE/OneBid/PlatformBid-BidFlow 与 **2026Q1 营销收入 +3%～4%**、B站三连自动投放、三六零 2025 年报互联网广告 43.94 亿元等节点。
+精编版与同日的完整版（约1.9万字）、简明版（约万字）一同生成，覆盖上述21家公司；长文见仓库 `output/summary_YYYY-MM-DD_19000.md` 与 `_9500.md`，检索提示见 `input/`。信息截至公开披露与定时任务联网复核时点，已核对 Google AI Max/DSA 迁移（含 2026-12-15 工作流更新）、Meta Q3 2026 GenRecs/GEM/Andromeda、腾讯 **Moira**、阿里 **AI 万相/AIGB3.0/NEZHA**、百度 GRAB、字节 **智擎版/UBMax Pro**、快手 **2026Q3 营销 179 亿/UAX 多 Agent**、B站 2026Q3 财报、三六零 2025 年报广告 43.94 亿等节点。
 """
 
 
