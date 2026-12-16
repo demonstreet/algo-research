@@ -1,1 +1,1 @@
-2026-12-16 15:31 UTC 联网复核：Google AI Max/DSA（Developers Blog 2026-06-11、Search Engine Land 2026-12-07/11）、Meta Q3 2026 业绩会 Andromeda/GEM/GenRecs、腾讯 Moira 全量（arXiv:2612.00834）、阿里 AI万相/AIGB3.0、字节智擎版/UBMax Pro、快手 OneBid/GAVE、B站 2026Q3 广告 30.9 亿、三六零 2025 年报互联网广告 43.94 亿、百度 GRAB 等公开披露。
+2026-12-16 16:02 UTC 联网复核（cron）：Google AI Max/DSA（Developers Blog 2026-06-11、Search Engine Land）；Meta Q3 2026 业绩会 Andromeda 1.4%/GEM/GenRecs；腾讯 Moira（arXiv:2612.00834）GMV +1.96%；快手 OneBid/GAVE；B站 Q3 广告 30.9 亿（HKEX 2026-11-24）；三六零 2025 年报广告 43.94 亿；其余节点对照 build_summaries.py 公开披露。
