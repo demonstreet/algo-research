@@ -1,1 +1,1 @@
-2026-12-16 05:30 UTC 联网复核：QCon2020效果广告排序演进；双出价加权→帕累托→自适应φ(pDCVR)（微信技术稿）；TFRA稀疏大模型+4.3%收入、ODL分钟级+6.2%（微信技术稿2024）；智绘AIGC渗透率约70%、稀疏大模型+ODL驱动收入10%+（数英王瑞阳访谈2024）；强化学习出价规划中。
+2026-12-16 06:35 UTC 联网复核：Google AI Max/DSA(Search Engine Land 2026-12-11、Google Developers 2026-08/06)、Meta Andromeda/GEM/GenRecs(business.meta.com 2026-10)、腾讯 GPR/Moira(arXiv/KDD)、阿里 AI万相/AIGB3.0、字节智擎版/UBMax Pro(2026-09)、快手 OneBid/GAVE(arXiv 2609.21550)、B站26Q3广告30.87亿(+20.1%)、三六零2025年报互联网广告43.94亿(+5.47%)等公开披露。
