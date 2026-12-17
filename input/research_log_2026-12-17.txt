@@ -128,3 +128,10 @@
 - 腾讯 Moira（arXiv 2612.00834）：PCAD 万级广告位、20%/80% full/lite 价值路由；12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含 GD 合约未分层稀释），参数量约 16.7×、在线资源 +11.7% 已全量。
 - Meta Q3、快手 Q3、B站 Q3、百度 GRAB 等与 COMPANIES 既有节点一致，无新增改写。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 22:03 UTC 定时任务联网复核（cron */30）：
+- Google Search insights（Help 18986070、SEL 504222、SEJ 2026-12-16、WebProWorld 2026-12-12）：Performance 卡 All/Google AI 七桶归因规则不变；任一 AI 元素生成或改写则整次曝光计入 Google AI；子功能拆分已上线，报表为归因非增量，须 AI Max 对照实验（≥50 转化/月 50/50 A/B 或 30 天稳定期前后对照）。
+- 腾讯 Moira（arXiv 2612.00834）：PCAD 万级广告位按近 30 日 slot 收入/请求分层，Top20% 请求走 full（~100M）/80% lite（~35M）；12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含 GD 合约未分层稀释），参数量约 16.7×、在线资源 +11.7% 已全量。
+- 雷峰网《中国广告引擎简史》与美团/京东召回实践（2024 InfoQ、技术沙龙）：宿华/严强快手商业化 2016 起、凤巢张栋 CTR 2009、王益 Peacock→广点通 2012；与 COMPANIES 历史节点一致，无新增改写。
+- Meta Q3、快手 Q3、B站 Q3、百度 GRAB 等与 COMPANIES 既有节点一致，无新增改写。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
