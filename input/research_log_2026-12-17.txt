@@ -1,3 +1,12 @@
+2026-12-17 16:34 UTC 定时任务联网复核（cron */30）：
+- Google Search insights：Help 18986070、SEL 504222（2026-12-11）、SEJ 2026-12-16 一致；Performance 卡 All/Google AI 七桶归因，任一 AI 元素改写即计入 Google AI，增量须 AI Max 实验或对应对照。
+- 腾讯 Moira（arXiv 2612.00834，2026-12-01）：20%/80% full/lite 价值路由，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含 GD 稀释），资源 +11.7% 已全量。
+- Meta Q3 2026（业绩会/Business 2026-10-28）：GenRecs 生成式检索进 Feed 转化近 +2%；GEM 站外 +1.7%、应用 +9.6%；Andromeda 复杂度 ×10 Facebook 转化 +1.4%（Business 稿 +1.37%）。
+- 快手 Q3（IR 2026-11-19）：线上营销 179/178.71 亿（-11.1%）；UAX 多 Agent、客户与消耗渗透均 >90%；净成交 ROI 渗透 34.7%；内容消费（短剧）消耗 YoY +100%。
+- B站 Q3（港交所 2026-11-24）：广告 30.9/30.87 亿（+20%），占营收 37.1%；AI 行业广告近 +95%。
+- 百度 GRAB（arXiv 2602.01865、官微 2025-04 落地）：CamA 多通道因果 Transformer，CTR +3.49%、收入/CPM +3.05%。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
 2026-12-17 10:30 UTC 定时任务联网检索摘要（cron）：
 - 雷峰网《中国广告引擎简史》：张栋凤巢 CTR（2009）、王益 Peacock/赤兔并入广点通（2012）、刘小兵 TensorFlow 广告排序→字节、宿华/严强快手商业化（2016）、盖坤 MLR/DIN→阿里妈妈。
 - 腾讯广点通（RTBChina）：2011 上线 RTB，2013 并入搜索广告团队，Peacock 语义定向、DMP；2015 微信广告与广点通合并社交与效果广告部；CVR 预估与智能出价（FTRL/在线学习）。
