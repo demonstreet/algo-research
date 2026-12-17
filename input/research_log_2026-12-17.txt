@@ -41,3 +41,10 @@
 - 京东 GRAM（SIGIR/WWW 2025）：召排一体共享文本 Code，在线 beam=10 返 300 条，A/B 收入 +2.46%、CTR +1.27%。
 - 拼多多（国信 2023/广发 2021）：自定义 CPC→OCPX→全站/标准→2024 商品推广；微信圈层匹配。
 - 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 15:04 UTC 定时任务联网复核（cron */30）：
+- Google Search insights：Help 18986070 确认 Performance 卡 All/Google AI 七桶归因；任一 AI 改写即计入 Google AI，增量须对照实验（SEJ 2026-12-11/16、SEL 504222）。
+- 腾讯 Moira（arXiv 2612.00834）：整体 GMV +1.96%、高价值流量 +2.64%、低价值 +0.64%（含 GD 稀释）；20%/80% full/lite 路由，资源 +11.7% 已全量。
+- B站 Q3（港交所/SEC 2026-11-24）：广告 30.87 亿元（+20%），占营收 37.1%；AI 行业广告近 +95%；效果 CTCVR +20%。
+- 快手 Q3（IR 2026-11-19）：线上营销 179 亿（-11.1%）；UAX 多 Agent、渗透超 90%；净成交 ROI 渗透 34.7%；短剧内容消费消耗 YoY +100%。
+- 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
