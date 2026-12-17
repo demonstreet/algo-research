@@ -42,6 +42,13 @@
 - 拼多多（国信 2023/广发 2021）：自定义 CPC→OCPX→全站/标准→2024 商品推广；微信圈层匹配。
 - 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
 
+2026-12-17 16:01 UTC 定时任务联网复核（cron */30）：
+- Google Search insights：Help 18986070 与 SEJ 2026-12-16、SEL 504222（2026-12-11）一致——Performance 卡 All/Google AI 七桶归因，任一 AI 改写即计入 Google AI，增量须 AI Max 实验（≥50 转化/月）或对照实验。
+- 腾讯 Moira（arXiv 2612.00834）：12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含未分层 GD 合约稀释）；20%/80% full/lite 路由，资源 +11.7% 已全量。
+- 快手 Q3（IR 2026-11-19）：线上营销 178.71/179 亿（-11.1%）；UAX 多 Agent 协同（选品/基建/出价），客户与消耗渗透均 >90%；净成交 ROI 渗透 34.7%；短剧等内容消费行业消耗 YoY +100%。
+- B站 Q3（港交所 2026-11-24）：广告 30.9/30.87 亿（+20%），占营收 37.1%；广告贡献当季收入增量约八成；AI 行业广告近 +95%。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`。
+
 2026-12-17 15:04 UTC 定时任务联网复核（cron */30）：
 - Google Search insights：Help 18986070 确认 Performance 卡 All/Google AI 七桶归因；任一 AI 改写即计入 Google AI，增量须对照实验（SEJ 2026-12-11/16、SEL 504222）。
 - 腾讯 Moira（arXiv 2612.00834）：整体 GMV +1.96%、高价值流量 +2.64%、低价值 +0.64%（含 GD 稀释）；20%/80% full/lite 路由，资源 +11.7% 已全量。
