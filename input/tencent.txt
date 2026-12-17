@@ -1,1 +1,1 @@
-2026-12-17 01:03 UTC 联网复核（cron）：广点通2011、Peacock主题模型、SPA三代检索、微信广点通2015合并、oCPA转化预估；与其余 build_summaries 节点交叉验证。
+2026-12-17 01:34 UTC 联网复核（cron）：交叉验证 Google AI Max 四项工作流（SEL/SEJ 2026-12-15/16）、Search Insights 子功能归因与 12-17 Growthengineer 综述；Meta Q3 2026 业绩会 GenRecs/GEM/Andromeda；腾讯 Moira arXiv:2612.00834；B站 Q3 广告 30.87 亿 SEC 2026-11-24；快手 Q3 营销 178.71 亿 HKEX 2026-11-19；与其余 build_summaries 节点一致。
