@@ -70,6 +70,13 @@
 - 腾讯 Moira（arXiv 2612.00834）：12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 稀释），20%/80% full/lite 价值路由，资源 +11.7% 已全量。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
 
+2026-12-17 18:01 UTC 定时任务联网复核（cron */30）：
+- Google Search insights（Help 18986070、SEL 504222 2026-12-11、SEJ 2026-12-16）：Performance 卡 All/Google AI 七桶归因；任一 AI 元素改写即计入 Google AI；子功能拆分报表已上线；增量须 AI Max 控制实验（≥50 转化/月）或前后对照，报表本身不证明 incrementality（Blippu/SEL 一致）。
+- 腾讯 Moira（arXiv 2612.00834）：20%/80% full/lite 价值路由、12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含未分层 GD 稀释），参数量约 16.7×、在线资源 +11.7% 已全量。
+- 快手 Q3（港交所/IR 2026-11-19）：线上营销 178.71 亿（-11.1%）；UAX 多 Agent、客户与消耗渗透均 >90%；净成交 ROI 渗透 34.7%；内容消费（短剧）消耗 YoY +100%。
+- B站 Q3（港交所 2026-11-24）：广告 30.87 亿（+20%），占营收 37.1%，贡献当季收入增量约 82%；AI 行业广告近 +95%。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
 2026-12-17 17:35 UTC 定时任务联网复核（cron */30）：
 - Google Search insights（Help 18986070、SEL 504222、SEJ 2026-12-16、Working Marketer 2026-12-14）：Performance 卡 All/Google AI 七桶归因规则未变；Google AI 为归因拆分而非增量，须对照实验评估 AI Max 子功能。
 - 腾讯 Moira（arXiv 2612.00834）：12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 合约未分层稀释）；MoMixer full/lite 20%/80% 路由，参数量约 16.7×、在线资源 +11.7% 已全量。
