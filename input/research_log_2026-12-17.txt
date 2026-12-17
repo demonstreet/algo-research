@@ -141,3 +141,10 @@
 - 百度 PaddleBox 文：凤巢 LR→离散 DNN→GPU；快手 UEQ/oCPC（中新网 2018）；美团生成式召回三阶段（2024 技术分享）；B站/小红书商业化时间线复核。
 - Google/Meta 公开史：AdWords 2000、Smart Bidding 2016；Meta 2007 Ads、学习相关性研究 2011。
 - 当季热点节点（Search insights、Moira、Q3 财报、GRAB）无新增改写；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字。
+
+2026-12-17 23:03 UTC 定时任务联网复核（cron */30）：
+- 360（InfoQ 2020、TechNode 2018）：MediaV 2016 并入后展示 oCPC PNN/ESMM/MMOE、搜索语义召回 DSSM→BERT；与 COMPANIES 一致。
+- 阿里妈妈（阿里云 1491377、InfoQ ArchSummit）：AIGB 四代出价 PID→LP→RL→生成式；DIN/DIEN 兴趣建模；与 COMPANIES 一致。
+- Google Ad Rank/Quality Score（AdWords 官方博客 2005–2008）：per-query 质量分、落地页质量；Amazon DSP 白皮书 ML 预测与 2023 升级；Meta Lattice/GEM（ai.meta.com 2023）。
+- 百度凤巢 PaddleBox 演进（ITPUB/AIQ 2023）、字节巨量引擎三阶段定向（oceanengine 2019）；无新增改写节点。
+- 已 clone `algo-research` 并执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
