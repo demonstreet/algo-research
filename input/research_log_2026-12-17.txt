@@ -28,3 +28,16 @@
 - 腾讯 Moira（arXiv 2612.00834）：PCAD 万级广告位、20%/80% full/lite 价值路由，12 天 A/B 整体 GMV +1.96%（高价值 +2.64%、低价值 +0.64%，含 GD 稀释），资源 +11.7% 已全量。
 - B站 Q3 港交所 2026-11-24：净营收 83.2 亿（+8%），广告 30.9 亿（+20%），占营收约 37.1%；广告贡献同比增量约八成。
 - 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 13:32 UTC 定时任务联网复核（cron）：
+- 字节巨量引擎（oceanengine/iresearch）：广告定向 1.0 固定位→2.0 CTR+人群→3.0 CTR+深度转化；2019 TAC 全链路 Tracking/Attribute/Convert；穿山甲开放算法变现；推荐架构 2012 协同过滤→Go 在线召回排序重排（bytedance_history）。
+- 腾讯微信广告（QCon 2017/PBODL arXiv 2017）：检索—粗选—精选；LR→FM→DNN 多目标；社交意愿+Ripple 传播节奏+node2vec 社交排序；广点通 2015 与微信广告合并。
+- 阿里妈妈（InfoQ 2018）：搜索营销三阶段竞价拍卖→个性化流量控制→智能化深度学习（匹配/预估/强化学习出价）。
+- Google（Rosenthal/Ben Gilbert）：AdRank 出价×CTR；大规模 LR 点击预测（KDD 2013）；LTV/pCTR/pCQ/pLQ（DOJ Ad Rank 材料）。
+- Meta（FAIR 2014 GBDT+LR；2023 Lattice；2025 GEM/Sequence Learning 披露）。
+- 百度凤巢（PaddleBox/FeaBox 2023）：2009 超大规模 LR→2014 离散 DNN→2019 GPU 千亿参数；信息流 MGS 图召回+MMOE 多任务精排（隐私政策算法说明）。
+- 美团外卖（tech.meituan 2022）：广告链路透传化、LBS 召回、DIN/DIEN/MTL/RL 出价、万亿 Embedding 特征工程。
+- 快手 GAVE/CBD（KDD/arXiv 2025）：生成式 RL 出价落地，平台广告收入披露超 +3%；CBD MCB Target Cost +2.0%。
+- 京东 GRAM（SIGIR/WWW 2025）：召排一体共享文本 Code，在线 beam=10 返 300 条，A/B 收入 +2.46%、CTR +1.27%。
+- 拼多多（国信 2023/广发 2021）：自定义 CPC→OCPX→全站/标准→2024 商品推广；微信圈层匹配。
+- 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
