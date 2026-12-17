@@ -97,6 +97,12 @@
 - B站 Q3（港交所 2026-11-24）：广告 30.87/30.9 亿（+20%），占营收 37.1%，同比增量贡献约八成。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
 
+2026-12-17 20:01 UTC 定时任务联网复核（cron */30）：
+- Google Search insights（Help 18986070、SEL 504222 2026-12-11、SEJ 2026-12-16、WebProWorld 2026-12-12）：Performance 卡 All/Google AI 七桶归因规则不变；任一 AI 元素生成或改写则整次曝光计入 Google AI；子功能拆分已上线，报表为归因非增量，须 AI Max 对照实验（≥50 转化/月 A/B 或 30 天前后对照）。
+- 腾讯 Moira（arXiv 2612.00834）：PCAD 万级广告位按近 30 日 slot 收入/请求分层，Top20% 请求走 full（~100M）/80% lite（~35M）；12 天 A/B 整体 GMV +1.96%（含 GD 未分层稀释），参数量约 16.7×、在线资源 +11.7% 已全量。
+- Meta Q3、快手 Q3、B站 Q3、百度 GRAB 等与 COMPANIES 既有节点一致，无新增改写。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
 2026-12-17 19:33 UTC 定时任务联网复核（cron */30）：
 - Google Search insights（Help 18986070、SEL 504222 2026-12-11、SEJ 2026-12-16、Relevant Audience 2026-12-14）：All/Google AI 七桶归因；任一 AI 元素生成或改写则整次曝光计入 Google AI；子功能拆分已上线，报表为归因非增量，须 AI Max 对照实验。
 - 腾讯 Moira（arXiv 2612.00834）：PCAD 万级广告位、按近 30 日收入/请求价值分层，Top20% 请求走 full（~100M）/80% lite（~35M）；12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 未分层稀释），参数量约 16.7×、在线资源 +11.7% 已全量。
