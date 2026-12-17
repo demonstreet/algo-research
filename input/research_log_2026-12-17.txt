@@ -1,0 +1,10 @@
+2026-12-17 10:30 UTC 定时任务联网检索摘要（cron）：
+- 雷峰网《中国广告引擎简史》：张栋凤巢 CTR（2009）、王益 Peacock/赤兔并入广点通（2012）、刘小兵 TensorFlow 广告排序→字节、宿华/严强快手商业化（2016）、盖坤 MLR/DIN→阿里妈妈。
+- 腾讯广点通（RTBChina）：2011 上线 RTB，2013 并入搜索广告团队，Peacock 语义定向、DMP；2015 微信广告与广点通合并社交与效果广告部；CVR 预估与智能出价（FTRL/在线学习）。
+- 字节巨量引擎：定向 1.0 固定位→2.0 CTR+人群→3.0 CTR+深度转化；2019 巨量引擎品牌；穿山甲联盟；TAC 转化跟踪归因模型。
+- Google：2002 AdWords Select CPC+CTR 排序；2005 质量分；2008  per-query 质量分。
+- Meta：2014 GBDT+LR 点击预估；2023 Meta Lattice；Andromeda 检索、GEM/GEM 生成式推荐。
+- 阿里妈妈：直通车 2014 千人千面；智能化三阶段竞价→个性化→AI（治平 InfoQ 2018）；万相台 2021；广告引擎 MatchServer/Trigger/Searcher、AIGB 出价。
+- 百度：凤巢 ML 深度应用（QCon）；信息流独立 Feed 系统 2017；ERNIE 搜索广告相关性（凤巢 2023）。
+- 美团：到店搜索广告 2018 逐层召回；2021 BERT 相关性 Badcase@5；2022 异构混排；2024 生成式召回三阶段。
+- 亚马逊 DSP：Performance+ 两塔网络、Transformer 行为建模、30 天浏览/12 月购买信号。
