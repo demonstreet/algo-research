@@ -135,3 +135,9 @@
 - 雷峰网《中国广告引擎简史》与美团/京东召回实践（2024 InfoQ、技术沙龙）：宿华/严强快手商业化 2016 起、凤巢张栋 CTR 2009、王益 Peacock→广点通 2012；与 COMPANIES 历史节点一致，无新增改写。
 - Meta Q3、快手 Q3、B站 Q3、百度 GRAB 等与 COMPANIES 既有节点一致，无新增改写。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 22:30 UTC 定时任务联网复核（cron */30）：
+- 雷峰网/投资界《中国广告引擎简史》、阿里无线推荐稿：张栋凤巢 CTR（2009）、王益 Peacock→广点通（2012）、盖坤 MLR/DIN、字节 Deep Retrieval（王崇）；与 COMPANIES 一致。
+- 百度 PaddleBox 文：凤巢 LR→离散 DNN→GPU；快手 UEQ/oCPC（中新网 2018）；美团生成式召回三阶段（2024 技术分享）；B站/小红书商业化时间线复核。
+- Google/Meta 公开史：AdWords 2000、Smart Bidding 2016；Meta 2007 Ads、学习相关性研究 2011。
+- 当季热点节点（Search insights、Moira、Q3 财报、GRAB）无新增改写；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字。
