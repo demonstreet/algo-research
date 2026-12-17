@@ -69,3 +69,9 @@
 - Google Search insights（Help 18986070、SEL 504222、SEJ 2026-12-16）：Performance 卡 All/Google AI 七桶归因不变；任一 AI 元素改写则整次曝光计入 Google AI，增量须 AI Max A/B（≥50 转化/月）或对照实验。
 - 腾讯 Moira（arXiv 2612.00834）：12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 稀释），20%/80% full/lite 价值路由，资源 +11.7% 已全量。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 17:35 UTC 定时任务联网复核（cron */30）：
+- Google Search insights（Help 18986070、SEL 504222、SEJ 2026-12-16、Working Marketer 2026-12-14）：Performance 卡 All/Google AI 七桶归因规则未变；Google AI 为归因拆分而非增量，须对照实验评估 AI Max 子功能。
+- 腾讯 Moira（arXiv 2612.00834）：12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 合约未分层稀释）；MoMixer full/lite 20%/80% 路由，参数量约 16.7×、在线资源 +11.7% 已全量。
+- 阿里妈妈 AI 万相/AIGB3.0（2026 产品全景指南、3 月盛典）：LMA3+四大 Agent；AIGB3.0 竞争狙击披露拿量 +8pp、毛利 +6pp、GMV +5pp；与 COMPANIES 既有表述一致。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
