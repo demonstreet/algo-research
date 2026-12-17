@@ -109,3 +109,9 @@
 - 快手 Q3（IR/MP 2026-11-19）：线上营销 17.871/17.9 十亿（-11.1%）；UAX 升级为多 Agent（中控+选品/基建/出价）；内容消费（AI 短剧）营销消耗 YoY +100%。
 - B站 Q3（SEC/HKEX 2026-11-24）：广告 30.87 亿（+20%）；业绩会披露效果 CTCVR YoY +20%、搜索广告 +50%、AI 行业广告近 +95%。
 - COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 20:33 UTC 定时任务联网复核（cron */30）：
+- Google Search insights（Help 18986070、SEL 504222 2026-12-11、SEJ 2026-12-16）：Performance 卡 All/Google AI 七桶归因；任一 AI 改写即计入 Google AI；增量须 AI Max A/B（≥50 转化/月）或稳定期前后对照，报表本身不证 incrementality。
+- 腾讯 Moira（arXiv 2612.00834）：20%/80% full/lite 价值路由、12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（GD 未分层稀释），资源 +11.7% 已全量。
+- 快手 Q3（IR/MP 2026-11-19）：线上营销 179 亿（-11.1%）；UAX 多 Agent 协同（中控+选品/基建/出价）；内容消费短剧营销消耗 YoY +100%。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
