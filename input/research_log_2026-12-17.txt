@@ -148,3 +148,9 @@
 - Google Ad Rank/Quality Score（AdWords 官方博客 2005–2008）：per-query 质量分、落地页质量；Amazon DSP 白皮书 ML 预测与 2023 升级；Meta Lattice/GEM（ai.meta.com 2023）。
 - 百度凤巢 PaddleBox 演进（ITPUB/AIQ 2023）、字节巨量引擎三阶段定向（oceanengine 2019）；无新增改写节点。
 - 已 clone `algo-research` 并执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+
+2026-12-17 23:34 UTC 定时任务联网复核（cron */30）：
+- Google Search insights：Help 18986070、SEL 504222（2026-12-11）、SEJ 601886（2026-12-16）；Performance 卡 All/Google AI 七桶归因，任一 AI 元素改写即计入 Google AI。
+- 腾讯 Moira（arXiv 2612.00834）：20%/80% full/lite 价值路由，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含 GD 稀释），资源 +11.7% 已全量。
+- Meta Q3 2026、快手 Q3（179 亿/-11.1%、UAX 多 Agent >90%）、B站 Q3（30.9 亿/+20%、AI 广告近 +95%）、百度 GRAB（arXiv 2602.01865，CTR +3.49%）与 COMPANIES 一致，无新增改写节点。
+- 已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
