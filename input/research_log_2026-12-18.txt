@@ -117,3 +117,9 @@
 - 联网复核：Google Search insights 七桶 Google AI 归因（Help 18986070、SEL 504222 2026-12-11、Relevant Audience/Working Marketer 2026-12-14 强调归因≠增量 lift）；腾讯 **Moira**（arXiv:2612.00834，20%/80% full/lite，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，资源 +11.7%，PCAD 已全量）；快手 Q3 线上营销 **17,871 百万**（-11.1%）、**UAX 多 Agent** 客户与消耗渗透均 **>90%**（ir.kuaishou / 3Q26 MP 2026-11-19）；Meta Q3、B站 Q3、百度 GRAB 与 COMPANIES 一致，无新增节点。
 - COMPANIES 无正文修订；`scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符）。
 - 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
+
+2026-12-18 14:01 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google Search insights 七桶 Google AI 归因（Help 18986070、SEL 504222 2026-12-11、Working Marketer 2026-12-14 强调归因≠增量 lift）；腾讯 **Moira**（arXiv:2612.00834，20%/80% full/lite，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，资源 +11.7%，PCAD 已全量）；快手 Q3 线上营销 **17,871 百万**（-11.1%）、**UAX 多 Agent**（ir.kuaishou/HKEX 2026-11-19）；Meta Q3、B站 Q3、百度 GRAB 与 COMPANIES 一致，无新增节点。
+- COMPANIES 无正文修订；`scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符）。
+- 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
