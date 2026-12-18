@@ -1,0 +1,7 @@
+2026-12-18 00:31 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`。
+- Google Search insights：Help 18986070、SEL 504222（2026-12-11）、SEJ 601886（2026-12-16）一致；Performance 卡 All/Google AI 七桶归因，任一 AI 元素改写即计入 Google AI，增量须对照实验。
+- 腾讯 Moira（arXiv 2612.00834）：20%/80% full/lite 价值路由，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%（含 GD 稀释），资源 +11.7% 已全量。
+- Meta Q3 2026、快手 Q3（179 亿/-11.1%、UAX 多 Agent 客户与消耗渗透均 >90%）、B站 Q3（30.9 亿/+20%、AI 广告近 +95%）、百度 GRAB（arXiv 2602.01865）与 COMPANIES 一致；字节巨量营销智擎版/UBMax Pro（2026-08/09）无新增节点。
+- COMPANIES 正文无新增需改写节点；已执行 `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
