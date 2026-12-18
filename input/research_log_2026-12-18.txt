@@ -51,3 +51,9 @@
 - 联网复核：Google Search insights 七桶 AI 归因（Help 18986070、SEL 504222 2026-12-11、SEJ 601886 2026-12-16）；腾讯 Moira（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%，已全量）；B站 Q3 2026 广告 30.87 亿（+20%）、AI 行业广告近 +95%（Nasdaq 2026-11-24）；百度 GRAB/CamA、Meta Q3、快手 Q3 与 COMPANIES 一致。
 - COMPANIES 无正文修订；`scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符）。
 - 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
+
+2026-12-18 07:00 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google Search insights 七桶 AI 归因（Help 18986070、SEL 504222 2026-12-11、SEJ 601886 2026-12-16）；腾讯 Moira（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，PCAD 已全量）；快手 Q3 线上营销 178.71 亿（-11.1%）、UAX 多 Agent 客户与消耗渗透均 >90%（GCS/界面 2026-11-19/21）；Meta/B站/百度 GRAB 与 COMPANIES 一致。
+- COMPANIES 无正文修订；`scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符）。
+- 产出路径同上。
