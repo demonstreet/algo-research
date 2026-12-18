@@ -33,3 +33,9 @@
 - 联网复核：腾讯 **Moira**（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，资源 +11.7%，已全量）；其余信源与上一窗口一致，COMPANIES 无正文修订。
 - `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符）。
 - 产出路径同上。
+
+2026-12-18 05:01 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：腾讯 Moira（arXiv:2612.00834，价值分层 20%/80% full/lite，整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，资源 +11.7%，PCAD 已全量）；快手 Q3 2026 线上营销 179 亿元（178.71 亿，-11.1%）、UAX 多 Agent 协同、全自动投放客户与消耗渗透均 >90%（ir.kuaishou 2026-11-19）；Google Search insights / AI Max 迁移节奏与 COMPANIES 一致。
+- COMPANIES 无新增节点；`scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符）。
+- 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
