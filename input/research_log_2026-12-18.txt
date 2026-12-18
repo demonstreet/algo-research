@@ -165,3 +165,9 @@
 - 联网检索复核：字节推荐/巨量、腾讯广点通、阿里妈妈 DIN/MLR、凤巢 PaddleBox、美团外卖预估三阶段、快手 UEQ/oCPC、拼多多全站推广等公开材料与 COMPANIES 主干一致；腾讯 **Moira**（arXiv:2612.00834，价值分层 20%/80%，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，服务资源 +11.7%，已全量）无新增节点。
 - COMPANIES 无正文修订；`scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符）。
 - 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
+
+2026-12-18 19:34 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google Search insights 七桶 Google AI 功能归因（Help 18986070、SEL 504222 2026-12-11、SEL 504468 2026-12-16、SEJ 601886）；腾讯 **Moira**（arXiv:2612.00834，20%/80% full/lite，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%、低价值 +0.64%，资源 +11.7%，PCAD 已全量）；快手 Q3 线上营销 **178.71 亿**（-11.1%）、**UAX 多 Agent** 与界面新闻披露客户/消耗渗透 **>90%**（GCS/HKEX 2026-11-19）；百度 **GRAB/CamA**（arXiv:2602.01865，2025-04 推荐广告全量，CTR +3.49%、收入 +3.05%）；Meta Q3、B站 Q3、字节智擎版/UBMax Pro 与 COMPANIES 一致，无正文修订。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符）。
+- 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
