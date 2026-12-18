@@ -16,3 +16,9 @@
 - 复核信源与上一窗口一致：Google Search insights（Help 18986070、SEL 504222、SEJ 601886）；腾讯 Moira（arXiv:2612.00834）；Meta Q3 2026（GenRecs/GEM/Andromeda）；快手 Q3 线上营销 179 亿（-11.1%）、UAX 多 Agent 渗透 >90%；B站 Q3 广告 30.9 亿（+20%）、AI 广告约 +95%；百度 GRAB/CamA（arXiv:2602.01865，CTR +3.49%）。
 - COMPANIES 无新增节点；`scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字。
 - 产出：`output/summary_2026-12-18_19000.md`、`summary_2026-12-18_9500.md`、`summary_2026-12-18_2000.md`、`summary_2026-12-18.md`。
+
+2026-12-18 03:01 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`。
+- 联网复核：快手 Q3 2026 线上营销 178.71 亿（-11.1%）、UAX 多 Agent（港交所/ir.kuaishou 2026-11-19）；腾讯 Moira（arXiv:2612.00834，GMV +1.96% 已全量）；与 COMPANIES 一致，无正文修订。
+- `scripts/build_summaries.py`：full 19652、medium 9840、short 1999 字（非空白字符）。
+- 产出路径同上；仓库已与 origin/main 同步。
