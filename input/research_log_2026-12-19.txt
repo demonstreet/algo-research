@@ -1,3 +1,9 @@
+2026-12-19 11:01 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（git pull 与 origin/main 同步）。
+- 联网复核：Google **Search insights** 七桶归因（Help 18986070；SEL 504222 2026-12-11；归因非增量 lift）；腾讯 **Moira**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%，PCAD 生产全量）；百度 **GRAB/CamA**（arXiv:2602.01865）；Meta Q3 **GenRecs/GEM/Andromeda**；快手 Q3 线上营销 **17,871 百万/179 亿**（-11.1%）、**UAX 多 Agent** 客户与消耗渗透 **>90%**、内容消费行业消耗同比 **>100%**；B站 Q3、三六零 2025 年报等与 COMPANIES 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-19_19000.md`、`summary_2026-12-19_9500.md`、`summary_2026-12-19_2000.md`、`summary_2026-12-19.md`。
+
 2026-12-19 10:33 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（git pull 与 origin/main 同步）。
 - 联网复核：Google **Search insights** 七桶归因（Help 18986070；SEL 504222 2026-12-11、SEJ 601886 2026-12-16；归因非增量 lift）、**AI Max 四项工作流**（SERoundtable 2026-12-15）；腾讯 **Moira**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%，生产全量）；百度 **GRAB/CamA**（arXiv:2602.01865）；Meta Q3 **GenRecs/GEM/Andromeda**；快手 Q3 线上营销 **17,871 百万/179 亿**（-11.1%）、**UAX 多 Agent** 客户与消耗渗透 **>90%**、内容消费行业消耗同比 **>100%**；B站 Q3、三六零 2025 年报等与 COMPANIES 一致，**无正文修订**。
