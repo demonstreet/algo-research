@@ -1,3 +1,9 @@
+2026-12-19 04:30 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google **Search insights** / AI Max 工作流（Help 18986070；SEL 504222/504468；SEJ 601886）；腾讯 **Moira**（arXiv:2612.00834，12 天 A/B GMV +1.96%，生产全量）；百度 **GRAB**（arXiv:2602.01865，CTR +3.49%、收入 +3.05%）；Meta Q3 **GenRecs/GEM/Andromeda**（财报与 business.meta 2026-10-28）；快手 Q3 **179 亿** 线上营销、**UAX 多 Agent** 客户/消耗渗透 **>90%**；与 COMPANIES 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-19_19000.md`、`summary_2026-12-19_9500.md`、`summary_2026-12-19_2000.md`、`summary_2026-12-19.md`。
+
 2026-12-19 03:31 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
 - 联网复核：腾讯 **Moira**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%、高价值 +2.64%，已生产全量）；Google **Search insights** Performance 卡 **All/Google AI** 与七类 AI Max 子功能组合归因（Help 18986070；SEL 504222 2026-12-11、SEJ 601886 2026-12-16，归因非增量 lift）；百度 **GRAB/CamA**（arXiv:2602.01865，推荐场景 2025-04 全量，CTR +3.49%、CPM/收入 +3.05%）；Meta Q3 **GenRecs** Feed 生成式检索转化近 +2%、**GEM** 站外 +1.7%/应用 +9.6%、**Andromeda** 复杂度 10× Facebook 转化 +1.37%；快手 Q3 线上营销 **179 亿**、**UAX 多 Agent** 渗透 >90%；其余与 COMPANIES 一致，**无正文修订**。
