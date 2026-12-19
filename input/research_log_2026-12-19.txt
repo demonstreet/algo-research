@@ -1,3 +1,9 @@
+2026-12-19 17:03 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（git pull 与 origin/main 同步）。
+- 联网复核：雷峰网/投资界《中国广告引擎简史》凤巢·广点通人才脉络；阿里妈妈 DIN/AIGB（InfoQ/阿里云开发者社区）；快手 UEQ/Persia（InfoQ）、商业化研报；美团外卖广告平台化/大规模 DNN（美团技术团队）；京东 CSCNN/GRAM/ListVCG（InfoQ）；Google Ad Rank/Quality Score、Meta advertising.museum 工程史；与 `COMPANIES` 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-19_19000.md`、`summary_2026-12-19_9500.md`、`summary_2026-12-19_2000.md`、`summary_2026-12-19.md`。
+
 2026-12-19 16:32 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（git pull 与 origin/main 同步）。
 - 联网复核：Google **Search insights** 七桶归因（Help 18986070；SEL 504222、SEJ 601886；**AI Max 四项工作流** SEL 504468）；腾讯 **Moira**（arXiv:2612.00834）；百度 **GRAB/CamA**（arXiv:2602.01865，2025-04 推荐广告全量）；Meta Q3 **GenRecs/GEM/Andromeda**；快手 Q3 线上营销 **179 亿**（-11.1%）、**UAX 多 Agent** 渗透 **>90%**；与 `COMPANIES` 一致，**无正文修订**。
