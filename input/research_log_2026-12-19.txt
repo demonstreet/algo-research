@@ -1,3 +1,9 @@
+2026-12-19 03:03 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：腾讯 **Moira**（arXiv:2612.00834，已生产全量）、快手 Q3 线上营销 **179 亿**（-11.1%）、**UAX 多 Agent** 客户/消耗渗透 **>90%**；Google AI Max/Search insights、Meta GenRecs/GEM、百度 GRAB、字节智擎版、B站 Q3 财报等与 COMPANIES 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-19_19000.md`、`summary_2026-12-19_9500.md`、`summary_2026-12-19_2000.md`、`summary_2026-12-19.md`。
+
 2026-12-19 02:02 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
 - 联网复核：Google SmartASS(2005 LR)、字节巨量 TAC/定向三阶段、腾讯广点通 Peacock、阿里 MLR/DIN、百度凤巢/PaddleBox、Meta GBDT+LR/DLRM/Lattice/序列学习；与 COMPANIES 一致，**无正文修订**。
