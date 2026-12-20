@@ -1,3 +1,9 @@
+2026-12-20 19:01 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google **Search insights** 七桶归因（Help 18986070；归因为「AI 触达」非增量 lift）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 **17,871 百万/约 179 亿**、同比 **-11.1%**、**UAX 多 Agent** 协同框架（HKEX/IR 2026-11-19）；B站 Q3 广告 **30.87 亿/+20%**（HKEX 2026-11-24，RMB）；三六零 2025 年报互联网广告 **43.94 亿/+5.47%**（cninfo 2026-04-30）；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-20_19000.md`、`summary_2026-12-20_9500.md`、`summary_2026-12-20_2000.md`、`summary_2026-12-20.md`。
+
 2026-12-20 18:31 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
 - 联网复核：字节定向三阶段/巨量引擎（巨量引擎官网、艾媒研报）、腾讯 AMS 三代检索与微信社交传播算法（腾讯云/QCon）、阿里妈妈 AIGB/万相台（阿里云/InfoQ）、百度凤巢 PaddleBox/GRAB（雷峰网/ITPub）、美团广告引擎与智能算力（美团技术团队）、Google AI Max/Meta GEM；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
