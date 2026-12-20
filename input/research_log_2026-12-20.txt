@@ -1,3 +1,9 @@
+2026-12-20 18:02 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
+- 联网复核：Google **Search insights** 七桶归因（Help 18986070；SEL 504222 2026-12-11；归因非增量 lift）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 **17,871 百万/约 179 亿**、同比 **-11.1%**、**UAX 多 Agent**（GCS/IR 2026-11-19）；B站 Q3 广告 **30.87 亿/+20%**（HKEX 2026-11-24）；三六零 2025 年报互联网广告 **43.94 亿/+5.47%**（cninfo 2026-04-30）；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-20_19000.md`、`summary_2026-12-20_9500.md`、`summary_2026-12-20_2000.md`、`summary_2026-12-20.md`。
+
 2026-12-20 17:34 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
 - 联网复核：360 点睛/智慧商业与 BERT 语义召回（InfoQ/Morketing）、阿里直通车—阿里妈妈—DIN/LMA（雷峰网/投资界）、Amazon A9/Sponsored Products（Capconvert/Vox）、百度凤巢 LR→离散 DNN/PaddleBox（ITPub/雷峰网）、B站三连/深度转化模型（数英/晚点）、快手磁力引擎/Persia GPU（InfoQ/雷峰网）、美团到店召回三阶段与 ListVCG 混排（美团技术团队）、微软 AdPredictor（ICML 2010）、拼多多全站推广与质量分竞价（国信/人人都是产品经理）、华为 HUAWEI Ads/oCPC/联邦学习（流媒体网/微信）；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
