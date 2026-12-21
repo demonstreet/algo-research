@@ -1,3 +1,4 @@
+2026-12-21 11:34 UTC 定时任务联网复核（cron */30）：Google Search insights All/Google AI 与七类 AI Max 功能组合归因（Help 18986070；SEL 504222 2026-12-11；SEJ 601886 2026-12-16；归因非增量 lift）；腾讯 Moira/MoMixer（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 179 亿/-11.1%、UAX 多 Agent 渗透 >90%；B站 Q3 广告 30.87 亿/+20%；与 scripts/build_summaries.py COMPANIES 一致，**无正文修订**；build_summaries full 19652/medium 9840/short 1999。
 2026-12-20 23:33 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步）。
 - 联网复核：腾讯广点通/Peacock、字节巨量引擎三阶段（巨量引擎官网、bytedance_history）、阿里妈妈 MLR→DIN（InfoQ/阿里云）、百度凤巢 PaddleBox/MOBIUS（ITPub/雷峰网）、Google AdWords 质量分与 AI Max 迁移节奏、Meta Feed 拍卖与 GEM/Andromeda（官方/行业稿）、Amazon A9/Sponsored Products（Vox/Wikipedia）；快手商业化/磁力引擎与盖坤算法脉络；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
