@@ -1,3 +1,9 @@
+2026-12-21 09:31 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（git pull，commit bd26af3）。
+- 联网复核：Google **Search insights** All/Google AI 与七类 AI Max 功能组合归因（Help 18986070；SEL 504222/504468；Working Marketer 2026-12-14）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，20%/80% 价值分层路由，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 **17,871 百万/约 179 亿**、同比 **-11.1%**、**UAX 多 Agent** 客户与消耗渗透率均超 90%（IR/MP 2026-11-19）；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
+- `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-21_19000.md`、`summary_2026-12-21_9500.md`、`summary_2026-12-21_2000.md`、`summary_2026-12-21.md`。
+
 2026-12-21 08:34 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 同步，commit 3786d5b）。
 - 联网复核：Google **Search insights** All/Google AI 与七类 AI Max 功能组合归因（Help 18986070；SEL 504222/504468；SEJ 601886）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20 价值分层，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 **17,871 百万/约 179 亿**、同比 **-11.1%**、**UAX 多 Agent** 客户与消耗渗透率均超 90%（IR/MP 2026-11-19）；与 `scripts/build_summaries.py` 中 `COMPANIES` 一致，**无正文修订**。
