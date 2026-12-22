@@ -1,3 +1,9 @@
+2026-12-22 03:03 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`。
+- 联网复核：Google DSA→AI Max 延至 **2027 年 2 月**、Search insights 七类 AI Max 组合归因（Google Developers Blog 2026-06-11、Help 18986070、SEL 504222 2026-12-11、SEJ 2026-12-16；归因非增量 lift）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 **2026 Q3** 线上营销 **约 179 亿/-11.1%**、**UAX 多 Agent** 渗透率超 90%（IR 2026-11-19；对照公开 2025 Q3 约 201 亿/+14% 为不同时点口径）；B站 **2026 Q3** 广告 **约 30.87 亿/+20%**（HKEX 2026-11-24）；阿里 **AI 万相/LMA3/AIGB3.0**（2026-03）；与 `scripts/build_summaries.py` 正文一致，**无修订**。
+- 重新执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数）。
+- 产出：`output/summary_2026-12-22_19000.md`、`summary_2026-12-22_9500.md`、`summary_2026-12-22_2000.md`、`summary_2026-12-22.md`。
+
 2026-12-22 02:34 UTC 定时任务联网复核（cron */30）：
 - 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`。
 - 联网复核：Google DSA→AI Max（Google Developers Blog 2026-06-11、SEL 2026-12-11：2027-02-01—28 自动迁移、2027-01-15 提醒）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20，12 天 A/B 整体 GMV +1.96%）；快手 Q3 线上营销 **RMB17,871百万/约179亿/-11.1%**、UAX 多 Agent 客户与消耗渗透率超 90%（IR 2026-11-19）；B站 Q3 广告 **RMB3,086.676百万/30.87亿元/+20%**（HKEX 2026-11-24）；阿里 **AI万相/LMA3/AIGB3.0**（2026-03 发布）；与 `scripts/build_summaries.py` 正文一致，**无修订**。
