@@ -56,3 +56,8 @@
 - 联网复核：Google **Search insights** All/Google AI 七类 AI Max 归因（support.google.com/google-ads/answer/18986070；SEL 504222、letsscalethis 2026-12-16）；DSA 自动迁移 **2027 年 2 月 1—28 日**（SEL 504117）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%，生产全量）；阿里 **AI 万相/LMA3/AIGB-Pearl/NEZHA**（淘天 2026-03、智源/微信 2026）；字节 **智擎版/UBMax Pro**（2026-08-29，TopMarketing 2026-09-01）；快手 Q3 线上营销 **RMB17,871百万/约17.9亿/-11.1%**、**UAX 多 Agent**（IR 2026-11-19）；B站 Q3 广告 **RMB3,086.676百万/约30.87亿/+20%**、效果 **CTCVR +20%**（HKEX/业绩会 2026-11-24）；与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
 - 产出：`output/summary_2026-12-23_19000.md`、`summary_2026-12-23_9500.md`、`summary_2026-12-23_2000.md`、`summary_2026-12-23.md`。
+
+2026-12-23 08:33 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research` 并 register-cloned-repo。
+- 联网复核：阿里妈妈年表 MLR/DIN/BCB（tanx.com、雷峰网、InfoQ）；字节 FTRL/广告人才链（bytedance_history、投资界）；Google AdRank/Quality Score（UCDavis、AdWords Blog）；凤巢 PaddleBox（Phoenix Nest PDF、ITPUB）；腾讯 Peacock/朋友圈 Ripple（腾讯云、QCon）；Meta Social Ads/ML（about.fb.com、MIT TR）；美团预估三阶段（tech.meituan.com）；拼多多全站推广（人人都是产品经理）；快手 Persia/定向体系（InfoQ、东方证券）。与 `scripts/build_summaries.py` 一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
