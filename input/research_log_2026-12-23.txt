@@ -115,3 +115,9 @@
 - 联网复核（21 家）：雷峰网《中国广告引擎简史》凤巢/广点通/阿里谱系；百度 PaddleBox、360 BERT 语义召回与 oCPC PNN；阿里 LMA/MIM/LUM；Meta GEM 2026 统一基础模型；华为 HDC 2026 Petal Genie；B站通义千问 InsightAgent；拼多多全站推广/标准推广；爱奇艺 oCPX；小红书 AIPS/全站智投；美团异构混排；快手商业化 UEQ 体系；与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
 - 产出：`output/summary_2026-12-23_19000.md`、`summary_2026-12-23_9500.md`、`summary_2026-12-23_2000.md`、`summary_2026-12-23.md`。
+
+2026-12-23 14:30 UTC 定时任务联网复核（cron */30）：
+- 已 clone/register `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 一致）。
+- 联网复核：Google AdWords→AdRank=出价×CTR→QS（Scott Karp/SEW 2005）；Meta News Feed 算法迭代与 2007 Facebook Ads（about.fb.com）；阿里直通车/阿里妈妈演进与 2024-08 万相台无界版整合（腾讯新闻/麦淘网）；字节巨量引擎三阶段与广告定向 1.0→3.0（oceanengine.com）；腾讯广点通/SPA/AMS/ad.qq.com 整合（新芽/21财经）；百度凤巢 2009-12 替代竞价排名与张栋 CTR 预估（雷峰网/微软 Phoenix Nest PDF）；与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+- 产出：`output/summary_2026-12-23_19000.md`、`summary_2026-12-23_9500.md`、`summary_2026-12-23_2000.md`、`summary_2026-12-23.md`。
