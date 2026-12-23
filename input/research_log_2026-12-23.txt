@@ -14,3 +14,9 @@
 - 联网复核：Google AI Max **Search insights** 七类子功能归因与 2027 年 2 月 DSA 自动迁移至标准搜索+AI Max（developers.google.com/ads/blog 2026-06/08；SEL 504222、SEJ 601886）；腾讯 **Moira**（arXiv:2612.00834，整体 GMV +1.96%，已生产全量）；快手 Q3 线上营销 **179 亿/-11.1%**、**UAX 多 Agent** 渗透超 90%（IR 2026-11-19、经济观察网）；B站 Q3 广告 **30.87 亿/+20%**、效果 **CTCVR +20%**（HKEX 2026-11-24）；与 `scripts/build_summaries.py` 一致，**无修订**。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
 - 产出路径：`output/summary_2026-12-23_19000.md`、`_9500.md`、`_2000.md`、`summary_2026-12-23.md`。
+
+2026-12-23 02:04 UTC 定时任务联网复核（cron */30）：
+- 已 clone/pull `https://github.com/demonstreet/algo-research`（与 origin/main 一致）。
+- 联网复核：Google **Search insights** AI Max 七类功能归因（support.google.com/answer/18986070；SEL 504222 2026-12-11）；DSA 自动迁移 **2027 年 2 月**（developers.google.com/ads/blog 2026-06）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，12 天 A/B GMV +1.96%，生产全量）；快手 Q3 线上营销 **RMB17,871百万/约179亿/-11.1%**、**UAX 多 Agent** 客户与消耗渗透超 90%（IR 2026-11-19）；B站 Q3 广告 **RMB3,087百万/约30.87亿/+20%**、效果 **CTCVR +20%**（业绩会 2026-11-24）；与 `scripts/build_summaries.py` 一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+- 产出路径：`output/summary_2026-12-23_19000.md`、`_9500.md`、`_2000.md`、`summary_2026-12-23.md`。
