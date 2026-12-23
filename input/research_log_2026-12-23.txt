@@ -26,3 +26,9 @@
 - 联网复核：全球巨头 AdWords/AdRank、Meta GEM/Andromeda、Amazon Advertising 2018 整合、微软 LinkedIn MSAN；中国侧广点通/凤巢/巨量引擎官方沿革；腾讯 **Moira**（arXiv:2612.00834，GMV +1.96%）；快手 Q3 线上营销 **178.71亿/-11.1%**（HKEX）；B站 Q3 广告 **30.87亿/+20%**、CTCVR **+20%**（HKEX）；与 `scripts/build_summaries.py` 一致，**无修订**。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
 - 产出路径：`output/summary_2026-12-23_19000.md`、`_9500.md`、`_2000.md`、`summary_2026-12-23.md`。
+
+2026-12-23 03:30 UTC 定时任务联网复核（cron */30）：
+- 已 clone/pull `https://github.com/demonstreet/algo-research`（与 origin/main 一致）。
+- 联网复核：Google **Search insights** AI Max 七类子功能归因与 12 月 15—16 日四项工作流（SEL 504222、SEJ 601886、letsscalethis 2026-12-16）；DSA 自动迁移 **2027 年 2 月 1—28 日**（developers.google.com/ads/blog 2026-06）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%，生产全量）；快手 Q3 线上营销 **RMB17,871百万/约179亿/-11.1%**、**UAX 多 Agent** 渗透超 90%（IR 2026-11-19）；B站 Q3 广告 **RMB3,087百万/约30.87亿/+20%**、效果 **CTCVR +20%**（业绩会 2026-11-24）；与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+- 产出路径：`output/summary_2026-12-23_19000.md`、`_9500.md`、`_2000.md`、`summary_2026-12-23.md`。
