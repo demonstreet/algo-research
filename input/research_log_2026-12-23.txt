@@ -8,3 +8,9 @@
 - 已 clone/pull `https://github.com/demonstreet/algo-research`（working tree 与 origin/main 一致）。
 - 联网复核：字节 **巨量引擎** 三阶段（内核搭建→流量发展→产品跃迁）、广告定向 1.0/2.0/3.0 与 **Deep oCPM**（oceanengine.com 官方）；腾讯广点通 CTR 演进 LR→在线学习→深度学习、**广告 3.0** 与大模型（腾讯云开发者社区、腾讯新闻 2023）；Meta 2002 **AdWords Select** 引入 CTR×出价排序、2024–2026 **GEM/Andromeda/GenRecs**（Meta Business、SEJ）；百度凤巢 2009 CTR 预估、PaddleBox/MOBIUS/GRAB（雷峰网、ITPUB、InfoQ）；阿里妈妈 DIN→万相台→**LMA/AIGB/NEZHA**（InfoQ、阿里云开发者社区）；其余公司与脚本正文无冲突。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+
+2026-12-23 01:31 UTC 定时任务联网复核（cron */30）：
+- 已 clone/pull `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research`（与 origin/main 一致）。
+- 联网复核：Google AI Max **Search insights** 七类子功能归因与 2027 年 2 月 DSA 自动迁移至标准搜索+AI Max（developers.google.com/ads/blog 2026-06/08；SEL 504222、SEJ 601886）；腾讯 **Moira**（arXiv:2612.00834，整体 GMV +1.96%，已生产全量）；快手 Q3 线上营销 **179 亿/-11.1%**、**UAX 多 Agent** 渗透超 90%（IR 2026-11-19、经济观察网）；B站 Q3 广告 **30.87 亿/+20%**、效果 **CTCVR +20%**（HKEX 2026-11-24）；与 `scripts/build_summaries.py` 一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+- 产出路径：`output/summary_2026-12-23_19000.md`、`_9500.md`、`_2000.md`、`summary_2026-12-23.md`。
