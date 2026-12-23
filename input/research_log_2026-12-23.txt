@@ -67,3 +67,9 @@
 - 联网复核：腾讯 **Moira/MoMixer**（arXiv:2612.00834，p=20，12 天 A/B 整体 GMV +1.96%，生产全量）；B站 Q3 广告 **RMB3,086.676百万/约30.9亿/+20%**、效果 **CTCVR +20%**（HKEX 2026-11-24）；字节巨量引擎三阶段与 FTRL 万亿特征（oceanengine.com、新浪 2025-11）；阿里 MLR→DIN→GwEN（InfoQ）；百度凤巢 PaddleBox（ITPUB）；Google GSP+Quality Score+AI Max 迁移（greghal.no、SEL）；Meta GEM/Andromeda（MIT TR、Meta Business）；亚马逊 DCAF-BERT（WWW 2022）；微软 AdPredictor（ICML 2010）；快手 UEQ/oCPC（雷峰网）；京东生成式 AI 全链路（InfoQ 2025）；拼多多标准/全站推广（woshipm 2023）。与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
 - 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
 - 产出：`output/summary_2026-12-23_19000.md`、`summary_2026-12-23_9500.md`、`summary_2026-12-23_2000.md`、`summary_2026-12-23.md`。
+
+2026-12-23 10:03 UTC 定时任务联网复核（cron */30）：
+- 已 clone `https://github.com/demonstreet/algo-research` 至 `/agent/repos/algo-research` 并 register-cloned-repo（与 origin/main 一致）。
+- 联网复核：360 点睛/DSSM→BERT 语义召回（InfoQ、九枝兰）；阿里直通车/阿里妈妈/大淘宝（腾讯新闻、雷峰网）；Amazon Advertising 2018 整合与 Sponsored Products（Vox、AdExchanger）；百度凤巢 LR→DNN/PaddleBox/AIBox（ITPUB、CIKM 2019）；字节巨量引擎三阶段与 2013 首单信息流 LBS 广告（凤凰网、oceanengine.com）；Google AdWords Select CPC+CTR 排序与 Search insights 七桶 AI Max 归因（Google Press 2002、support.google.com/answer/18986070、SEL 504222）；腾讯 **Moira/MoMixer**（arXiv:2612.00834，12 天 A/B 整体 GMV +1.96%，生产全量）。与 `scripts/build_summaries.py` COMPANIES 正文一致，**无修订**。
+- 执行 `scripts/build_summaries.py`：full **19652**、medium **9840**、short **1999** 字（非空白字符计数，目标区间达标）。
+- 产出：`output/summary_2026-12-23_19000.md`、`summary_2026-12-23_9500.md`、`summary_2026-12-23_2000.md`、`summary_2026-12-23.md`。
